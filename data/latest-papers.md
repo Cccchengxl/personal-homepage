@@ -1,7 +1,14 @@
 # Latest papers for 程旭丽
 
-Updated: 2026-11-29T05:15:46.882744+00:00
+Updated: 2026-11-30T05:50:14.104671+00:00
 Window: last 14 days
+
+## Notes
+
+- arXiv query failed for 机器学习分子动力学模拟与热力学性质: HTTP Error 429: Unknown Error
+- 机器学习分子动力学模拟与热力学性质 kept previous papers because the current query returned 0 results.
+- arXiv query failed for 凝聚态物理强关联体系和多铁性质: The read operation timed out
+- 凝聚态物理强关联体系和多铁性质 kept previous papers because the current query returned 0 results.
 
 ## 机器学习分子动力学模拟与热力学性质
 
@@ -15,8 +22,8 @@ Window: last 14 days
 - Score: 14.0
 - Match: 标题匹配 MACE potential; 近两周发布
 
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 在这里，我们用针对MgO、MgSiO3布里奇曼石（Pv）和MgSiO3后钙钛矿（PPv）的特定相、经过精细调整的MACE势能来替代这些评估。这些势能再现了所有三个相的DFT能量、力、应力、压-体关系和压缩态声子。对于0 GPa下的MgO，在其他方面相同的输运计算中，将MACE力替换为DFT力，使$κ_{\mathrm{latt}}$在300 K下变化0.2%，在2000 K下变化1.9%。 在相同的压力和温度下，PPv的导电性比Pv高44-55%，并且具有很强的各向异性，其中$κ_{[100]}/κ_{[010]}$的范围为1.7至2.1。准谐相界具有 $(7.4 \pm 0.1)$ MPa/K 的克拉贝龙斜率，并在 116.2 GPa 和 2660 K 处与模型地热线相交，在此处相变使硅酸盐导热率提高了 47%，达到 8.6 W/(m K)。 基底热边界层中的加热使MgO和PPv的导热系数在CMB处降低至37.3和6.7 W/(m K)，其中对于由80 vol%硅酸盐和20 vol% MgO组成的无铁聚集体，Hashin-Shtrikman界限为9.5-11.4 W/(m K)，涵盖了早期热流估算中使用的10 W/(m K)。密度-温度参数化为下地幔热模型提供了内在的端元参考。
-**讨论重点：** 准谐波相界具有$(7.4 \pm 0.1)$ MPa/K的克拉佩龙斜率，并在116.2 GPa和2660 K处与模型地热线相交，在此处相变使硅酸盐导热率提高了47%，达到8.6 W/(m K)。线性化声子玻尔兹曼输运方程（LBTE）的直接解需要对每个热力学状态进行数千次密度泛函理论（DFT）力学评估。 结合关键词看，阅读时应重点关注MACE 势函数相关的自由能路径、相稳定性、热力学量的不确定性，以及势函数误差如何传递到宏观性质。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注MACE 势函数相关的自由能路径、相稳定性、热力学量的不确定性，以及势函数误差如何传递到宏观性质。
 
 ### 2. Comparative Molecular Dynamics Study of Initial Oxide Film Growth on Al, Mg, and Ti Using a Universal Neural Network Potential
 
@@ -28,8 +35,8 @@ Window: last 14 days
 - Score: 14.0
 - Match: 标题匹配 neural network potential; 近两周发布
 
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 所有金属氧化物的膜厚度均继续随模拟时间的对数成比例增加，这与卡夫雷拉-莫特理论相一致。铝和钛的氧化物在表面生长，而镁的氧化物则在镁金属中生长。在氧化物中，Al、Mg和Ti的配位数分别约为4.4、4.3和5.2倍。
-**讨论重点：** 在许多金属（如铝和钛）中，会自发形成氧化膜，该氧化膜可能是钝化的。我们使用通用神经网络势（NNP）通过分子动力学（MD）对三种主要轻质结构金属（Al、Mg和Ti）上的氧化膜形成进行了直接计算观察。 结合关键词看，阅读时应重点关注神经网络势相关的有效模型参数、电子关联强度、相图边界以及可与实验对照的谱学或输运信号。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注神经网络势相关的有效模型参数、电子关联强度、相图边界以及可与实验对照的谱学或输运信号。
 
 ### 3. OMNI-P3x universal neural network potential for large-scale computational photochemistry workflows
 
@@ -42,7 +49,7 @@ Window: last 14 days
 - Match: 标题匹配 neural network potential; 近两周发布
 
 **中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
-**讨论重点：** 计算光化学为新材料的设计和理解提供支持。我们通过筛选包含234,375个查尔酮衍生物的组合库来展示其实用性，其中预训练模型执行基态几何优化，并无需额外的量子力学（QM）计算即可预测吸收特性。 结合关键词看，阅读时应重点关注神经网络势相关的第一性原理设置、对称性分析、能带或响应函数计算，以及这些量与可观测物性的对应关系。
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注神经网络势相关的第一性原理设置、对称性分析、能带或响应函数计算，以及这些量与可观测物性的对应关系。
 
 ### 4. Orientation-Tunable Interfacial Thermal Conductance in Lateral MoSe2/MoS2 Heterostructures: A Deep Potential Molecular Dynamics Study
 
@@ -67,8 +74,8 @@ Window: last 14 days
 - Score: 10.0
 - Match: 摘要匹配 machine learning interatomic potential; 近两周发布
 
-**中文摘要：** 准确预测热力学溶解度在药物发现中至关重要，因为它会影响口服生物利用度，并指导制剂化学方面的决策。固有溶解度的第一性原理计算有可能实现优于现有直接、数据驱动型预测器的泛化能力，后者在训练分布之外通常会遭受显著的性能下降。 虽然自由能微扰计算为估算这些量提供了一个严谨的框架，但其准确性通常受所用经验力场的质量限制。在本文中，我们介绍了一种由MACE系列机器学习原子间势能驱动的计算工作流程，用于计算中性类药物分子的溶解度。 QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
-**讨论重点：** 在本文中，我们提出了一种由MACE系列机器学习原子间势能驱动的计算工作流程，用于计算中性类药物分子的溶解度。虽然自由能微扰计算为估算这些量提供了一个严谨的框架，但其准确性通常受所用经验力场的质量限制。 结合关键词看，阅读时应重点关注机器学习原子间势相关的自由能路径、相稳定性、热力学量的不确定性，以及势函数误差如何传递到宏观性质。
+**中文摘要：** 自动翻译暂不可用，以下为原文摘要：Accurate prediction of thermodynamic solubility is critical in drug discovery, where it influences oral bioavailability and drives decisions in formulation chemistry. First-principles calculations of intrinsic solubility offer the potential to achieve superior generalization to existing direct, data-driven predictors, which often suffer significant performance degradation outside of their training distribution. Whilst free energy perturbation calculations provide a rigorous framework to estimate these quantities, their accuracy is typically limited by the quality of the empirical force field used. In this work, we present a computational workflow driven by the MACE family of machine learning interatomic potentials to compute the solubility of neutral drug-like molecules. We introduce $λ$-MACE, a potential optimised for condensed-phase free energy calculations, which enables hydration free energy calculations at experimental accuracy on an evaluation set of 70 compounds from the FreeSolv database selected for their relevance to medicinal chemistry. We further combine these hydration free energy calculations with sublimation free energy calculations to predict crystalline solubility given a known experimental crystal structure, on an additional set of 10 compounds. We achieve state-of-the-art performance for each leg of the calculation, with experimental accuracy for the hydration leg, and accuracy competitive with industry-standard DFT for the sublimation leg. However, the overall errors after combining both legs lead to accuracy of 1.53 log units. This is significantly above the experimental accuracy (0.17-0.6 log units). Closing this gap will require substantially tighter accuracy in each leg, on the order of half of chemical accuracy (0.5 kcal/mol)...
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注机器学习原子间势相关的自由能路径、相稳定性、热力学量的不确定性，以及势函数误差如何传递到宏观性质。
 
 ### 6. Machine learning interatomic potentials and orientational defects in polymers
 
