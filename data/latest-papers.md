@@ -1,13 +1,13 @@
 # Latest papers for 程旭丽
 
-Updated: 2026-11-30T05:50:14.104671+00:00
+Updated: 2026-12-01T13:52:10.084739+00:00
 Window: last 14 days
 
 ## Notes
 
 - arXiv query failed for 机器学习分子动力学模拟与热力学性质: HTTP Error 429: Unknown Error
 - 机器学习分子动力学模拟与热力学性质 kept previous papers because the current query returned 0 results.
-- arXiv query failed for 凝聚态物理强关联体系和多铁性质: The read operation timed out
+- arXiv query failed for 凝聚态物理强关联体系和多铁性质: HTTP Error 429: Unknown Error
 - 凝聚态物理强关联体系和多铁性质 kept previous papers because the current query returned 0 results.
 
 ## 机器学习分子动力学模拟与热力学性质
@@ -22,8 +22,8 @@ Window: last 14 days
 - Score: 14.0
 - Match: 标题匹配 MACE potential; 近两周发布
 
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
-**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注MACE 势函数相关的自由能路径、相稳定性、热力学量的不确定性，以及势函数误差如何传递到宏观性质。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 在这里，我们用针对MgO、MgSiO3布里奇曼石（Pv）和MgSiO3后钙钛矿（PPv）的特定相、经过微调的MACE势能来替代这些评估。这些势能再现了所有三个相的DFT能量、力、应力、压强-体积关系和压缩态声子。对于0 GPa下的MgO，在其他方面相同的输运计算中，将MACE力替换为DFT力，使$κ_{\mathrm{latt}}$在300 K下变化0.2%，在2000 K下变化1.9%。 在相同的压力和温度下，PPv 的导电性比 Pv 高 44-55%，并且具有强各向异性，其中 $κ_{[100]}/κ_{[010]}$ 的范围为 1.7 至 2.1。准谐相界具有$(7.4 \pm 0.1)$ MPa/K的克拉贝龙斜率，并在116.2 GPa和2660 K处与模型地热线相交，在此处相变使硅酸盐导热率提高了47%，达到8.6 W/(m K)。 在核幔边界（CMB），基底热边界层中的加热使MgO和PPv的导热率降低至37.3和6.7 W/(m K)，其中，对于由80 vol%硅酸盐和20 vol% MgO组成的无铁聚集体，Hashin-Shtrikman界限为9.5-11.4 W/(m K)，涵盖了早期热流估算中使用的10 W/(m K)。密度-温度参数化为下地幔热模型提供了内在的端元参考。
+**讨论重点：** 准谐相界具有$(7.4 \pm 0.1)$ MPa/K的克拉珀龙斜率，并在116.2 GPa和2660 K处与模型地热线相交，在此处相变使硅酸盐导热率提高了47%，达到8.6 W/(m K)。线性化声子玻尔兹曼输运方程（LBTE）的直接解需要对每个热力学状态进行数千次密度泛函理论（DFT）力学评估。 结合关键词看，阅读时应重点关注MACE 势函数相关的自由能路径、相稳定性、热力学量的不确定性，以及势函数误差如何传递到宏观性质。
 
 ### 2. Comparative Molecular Dynamics Study of Initial Oxide Film Growth on Al, Mg, and Ti Using a Universal Neural Network Potential
 
@@ -35,8 +35,8 @@ Window: last 14 days
 - Score: 14.0
 - Match: 标题匹配 neural network potential; 近两周发布
 
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
-**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注神经网络势相关的有效模型参数、电子关联强度、相图边界以及可与实验对照的谱学或输运信号。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 所有金属氧化物的膜厚度均继续随模拟时间的对数成比例增加，这与卡夫雷拉-莫特理论相一致。铝和钛的氧化物在表面生长，而镁的氧化物则生长到镁金属中。在氧化物中，Al、Mg和Ti的配位数分别约为4.4、4.3和5.2。
+**讨论重点：** 在许多金属（如铝和钛）中，会自发形成氧化膜，该氧化膜可能是钝化的。我们使用通用神经网络势（NNP）通过分子动力学（MD）对三种主要轻质结构金属（Al、Mg和Ti）上的氧化膜形成进行了直接计算观察。 结合关键词看，阅读时应重点关注神经网络势相关的有效模型参数、电子关联强度、相图边界以及可与实验对照的谱学或输运信号。
 
 ### 3. OMNI-P3x universal neural network potential for large-scale computational photochemistry workflows
 
