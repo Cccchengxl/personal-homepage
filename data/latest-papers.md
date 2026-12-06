@@ -1,13 +1,11 @@
 # Latest papers for 程旭丽
 
-Updated: 2026-12-05T05:47:44.782782+00:00
+Updated: 2026-12-06T05:32:22.644110+00:00
 Window: last 14 days
 
 ## Notes
 
-- arXiv query failed for 机器学习分子动力学模拟与热力学性质: The read operation timed out
-- 机器学习分子动力学模拟与热力学性质 kept previous papers because the current query returned 0 results.
-- arXiv query failed for 凝聚态物理强关联体系和多铁性质: The read operation timed out
+- arXiv query failed for 凝聚态物理强关联体系和多铁性质: HTTP Error 429: Unknown Error
 - 凝聚态物理强关联体系和多铁性质 kept previous papers because the current query returned 0 results.
 
 ## 机器学习分子动力学模拟与热力学性质
@@ -19,26 +17,13 @@ Window: last 14 days
 - Venue: cond-mat.mtrl-sci, physics.chem-ph
 - Authors: Harveen Kaur, Edgar Olehnovics, Venkat Kapil, Matteo Salvalaglio
 - Link: https://arxiv.org/abs/2612.05888v1
-- Score: 18.0
+- Score: 16.0
 - Match: 标题匹配 machine learning interatomic potential; 最近 3 天发布
 
-**中文摘要：** 预测分子晶体的热力学稳定性需要进行精确的自由能计算，其中能量和熵的贡献均根据从第一性原理导出的非谐性势能面进行估算。 传统上，基于热力学积分的方法被用于自由能估算，但为了在自由能扰动下实现连续状态之间有足够的构型重叠，需要多个中间状态，这使得这些方法计算成本高昂，即使是使用（经过微调的）基础机器学习原子间势的模拟也是如此。 QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
+**中文摘要：** 预测分子晶体的热力学稳定性需要进行精确的自由能计算，其中能量和熵的贡献均需根据从第一性原理导出的非谐波势能面进行估算。 传统上，基于热力学积分的方法被用于自由能估算，但为了在自由能扰动下实现连续状态之间充分的构型重叠，需要多个中间状态，这使得这些方法在计算上成本高昂，即使是使用（经过微调的）基础机器学习原子间势的模拟也是如此。 QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
 **讨论重点：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 结合关键词看，阅读时应重点关注机器学习原子间势相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
 
-### 2. Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming
-
-- Source: arXiv
-- Date: 2026-11-27T16:03:06Z
-- Venue: physics.comp-ph, cond-mat.mtrl-sci
-- Authors: Xiaoyun Yu, Yicheng Chen, Peichen Zhong
-- Link: https://arxiv.org/abs/2611.37665v1
-- Score: 15.0
-- Match: 标题匹配 machine learning molecular dynamics; 摘要匹配 machine learning interatomic potential; 近两周发布
-
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 消除这一激活存储墙，使集体静电、界面和场驱动现象的器件级模拟进入了常规原子建模的范畴。
-**讨论重点：** 本文介绍ERStream，这是一种用于学习电荷等变MLIP的GPU引擎，适用于单层和双层MACE-ER和DPA4C-ER。ERStream 在全局求解之前丢弃前向激活，然后在求解之后按分块重新物化这些激活，从而将神经记忆限制在一个分块内，而不会改变训练好的势能。 结合关键词看，阅读时应重点关注机器学习分子动力学、机器学习原子间势相关的模拟体系、时间尺度、温度条件、动力学稳定性，以及有限温度性质对势函数质量的敏感性。
-
-### 3. Orientation-Tunable Interfacial Thermal Conductance in Lateral MoSe2/MoS2 Heterostructures: A Deep Potential Molecular Dynamics Study
+### 2. Orientation-Tunable Interfacial Thermal Conductance in Lateral MoSe2/MoS2 Heterostructures: A Deep Potential Molecular Dynamics Study
 
 - Source: arXiv
 - Date: 2026-11-18T14:51:32Z
@@ -48,8 +33,21 @@ Window: last 14 days
 - Score: 14.0
 - Match: 标题匹配 deep potential molecular dynamics; 摘要匹配 DeepMD; 摘要匹配 DeePMD-kit
 
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 这些结果共同为研究横向TMD异质结构中的热传输提供了一个稳健的机器学习框架，并确定了界面取向是控制这些结处散热的有效手段。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
 **讨论重点：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 结合关键词看，阅读时应重点关注深度势分子动力学、DeepMD、DeePMD-kit相关的模拟体系、时间尺度、温度条件、动力学稳定性，以及有限温度性质对势函数质量的敏感性。
+
+### 3. Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming
+
+- Source: arXiv
+- Date: 2026-11-27T16:03:06Z
+- Venue: physics.comp-ph, cond-mat.mtrl-sci
+- Authors: Xiaoyun Yu, Yicheng Chen, Peichen Zhong
+- Link: https://arxiv.org/abs/2611.37665v1
+- Score: 13.0
+- Match: 标题匹配 machine learning molecular dynamics; 摘要匹配 machine learning interatomic potential; 近两周发布
+
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注机器学习分子动力学、机器学习原子间势相关的模拟体系、时间尺度、温度条件、动力学稳定性，以及有限温度性质对势函数质量的敏感性。
 
 ### 4. Are universal machine learning interatomic potentials (uMLIPs) a real alternative to classical interatomic potentials for the allotropes of 2D materials?
 
@@ -58,7 +56,7 @@ Window: last 14 days
 - Venue: cond-mat.mtrl-sci, cond-mat.mes-hall
 - Authors: Marcin Maździarz
 - Link: https://arxiv.org/abs/2611.39533v1
-- Score: 13.0
+- Score: 12.0
 - Match: 标题匹配 machine learning interatomic potential; 近两周发布
 
 **中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 此外，它们在CPU上的计算成本与经典原子间势能的计算成本相比如何？
@@ -71,10 +69,10 @@ Window: last 14 days
 - Venue: cond-mat.mtrl-sci
 - Authors: Amrendra Kumar Tiwari, Sandro Jahn
 - Link: https://arxiv.org/abs/2611.32761v1
-- Score: 9.0
+- Score: 8.0
 - Match: 标题匹配 MACE potential; 近两周发布
 
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 在这里，我们用针对MgO、MgSiO3布里奇曼石（Pv）和MgSiO3后钙钛矿（PPv）的特定相精细调谐MACE势能来替代这些评估。这些势能再现了所有三个相的DFT能量、力、应力、压力-体积关系和压缩态声子。对于 0 GPa 下的 MgO，在其他方面相同的输运计算中，将 MACE 力替换为 DFT 力，使 $κ_{\mathrm{latt}}$ 在 300 K 下变化 0.2%，在 2000 K 下变化 1.9%。（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
 **讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注MACE 势函数相关的自由能路径、相稳定性、热力学量的不确定性，以及势函数误差如何传递到宏观性质。
 
 ### 6. Comparative Molecular Dynamics Study of Initial Oxide Film Growth on Al, Mg, and Ti Using a Universal Neural Network Potential
@@ -84,7 +82,7 @@ Window: last 14 days
 - Venue: cond-mat.mtrl-sci
 - Authors: Yoyo Hinuma, Taisuke Hasegawa
 - Link: https://arxiv.org/abs/2611.32659v1
-- Score: 9.0
+- Score: 8.0
 - Match: 标题匹配 neural network potential; 近两周发布
 
 **中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
@@ -136,7 +134,7 @@ Window: last 14 days
 - Venue: physics.chem-ph
 - Authors: J. Harry Moore, Paul Mortenson, Davide Branduardi, Pavel Buslaev, Javier Antorán, Laurence Midgley
 - Link: https://arxiv.org/abs/2611.33408v1
-- Score: 5.0
+- Score: 4.0
 - Match: 摘要匹配 machine learning interatomic potential; 近两周发布
 
 **中文摘要：** 自动翻译暂不可用，以下为原文摘要：Accurate prediction of thermodynamic solubility is critical in drug discovery, where it influences oral bioavailability and drives decisions in formulation chemistry. First-principles calculations of intrinsic solubility offer the potential to achieve superior generalization to existing direct, data-driven predictors, which often suffer significant performance degradation outside of their training distribution. Whilst free energy perturbation calculations provide a rigorous framework to estimate these quantities, their accuracy is typically limited by the quality of the empirical force field used. In this work, we present a computational workflow driven by the MACE family of machine learning interatomic potentials to compute the solubility of neutral drug-like molecules. We introduce $λ$-MACE, a potential optimised for condensed-phase free energy calculations, which enables hydration free energy calculations at experimental accuracy on an evaluation set of 70 compounds from the FreeSolv database selected for their relevance to medicinal chemistry. We further combine these hydration free energy calculations with sublimation free energy calculations to predict crystalline solubility given a known experimental crystal structure, on an additional set of 10 compounds. We achieve state-of-the-art performance for each leg of the calculation, with experimental accuracy for the hydration leg, and accuracy competitive with industry-standard DFT for the sublimation leg. However, the overall errors after combining both legs lead to accuracy of 1.53 log units. This is significantly above the experimental accuracy (0.17-0.6 log units). Closing this gap will require substantially tighter accuracy in each leg, on the order of half of chemical accuracy (0.5 kcal/mol)...
