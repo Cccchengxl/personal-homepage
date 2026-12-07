@@ -1,10 +1,12 @@
 # Latest papers for 程旭丽
 
-Updated: 2026-12-06T05:32:22.644110+00:00
+Updated: 2026-12-07T05:52:46.026280+00:00
 Window: last 14 days
 
 ## Notes
 
+- arXiv query failed for 机器学习分子动力学模拟与热力学性质: The read operation timed out
+- 机器学习分子动力学模拟与热力学性质 kept previous papers because the current query returned 0 results.
 - arXiv query failed for 凝聚态物理强关联体系和多铁性质: HTTP Error 429: Unknown Error
 - 凝聚态物理强关联体系和多铁性质 kept previous papers because the current query returned 0 results.
 
@@ -20,7 +22,7 @@ Window: last 14 days
 - Score: 16.0
 - Match: 标题匹配 machine learning interatomic potential; 最近 3 天发布
 
-**中文摘要：** 预测分子晶体的热力学稳定性需要进行精确的自由能计算，其中能量和熵的贡献均需根据从第一性原理导出的非谐波势能面进行估算。 传统上，基于热力学积分的方法被用于自由能估算，但为了在自由能扰动下实现连续状态之间充分的构型重叠，需要多个中间状态，这使得这些方法在计算上成本高昂，即使是使用（经过微调的）基础机器学习原子间势的模拟也是如此。 QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
+**中文摘要：** 预测分子晶体的热力学稳定性需要进行精确的自由能计算，其中能量和熵的贡献均根据从第一性原理导出的非谐波势能面进行估算。 传统上，基于热力学积分的方法被用于自由能估算，但为了在自由能扰动下实现连续状态之间充分的构型重叠，需要多个中间状态，这使得这些方法计算成本高昂，即使是使用（经过微调的）基础机器学习原子间势的模拟也是如此。 QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
 **讨论重点：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 结合关键词看，阅读时应重点关注机器学习原子间势相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
 
 ### 2. Orientation-Tunable Interfacial Thermal Conductance in Lateral MoSe2/MoS2 Heterostructures: A Deep Potential Molecular Dynamics Study
@@ -33,7 +35,7 @@ Window: last 14 days
 - Score: 14.0
 - Match: 标题匹配 deep potential molecular dynamics; 摘要匹配 DeepMD; 摘要匹配 DeePMD-kit
 
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 这些结果共同为研究横向TMD异质结构中的热传输提供了一个稳健的机器学习框架，并确定了界面取向是控制这些结处散热的有效手段。
 **讨论重点：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 结合关键词看，阅读时应重点关注深度势分子动力学、DeepMD、DeePMD-kit相关的模拟体系、时间尺度、温度条件、动力学稳定性，以及有限温度性质对势函数质量的敏感性。
 
 ### 3. Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming
@@ -46,8 +48,8 @@ Window: last 14 days
 - Score: 13.0
 - Match: 标题匹配 machine learning molecular dynamics; 摘要匹配 machine learning interatomic potential; 近两周发布
 
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
-**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注机器学习分子动力学、机器学习原子间势相关的模拟体系、时间尺度、温度条件、动力学稳定性，以及有限温度性质对势函数质量的敏感性。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 消除这一激活存储墙，使集体静电、界面和场驱动现象的器件级模拟能够通过常规原子建模来实现。
+**讨论重点：** 本文介绍ERStream，这是一种用于学习电荷等变MLIP的GPU引擎，应用于单层和双层MACE-ER和DPA4C-ER。ERStream 在全局求解之前丢弃前向激活，然后在求解之后按分块重新物化这些激活，从而将神经记忆限制在一个分块内，同时不改变训练好的势能。 结合关键词看，阅读时应重点关注机器学习分子动力学、机器学习原子间势相关的模拟体系、时间尺度、温度条件、动力学稳定性，以及有限温度性质对势函数质量的敏感性。
 
 ### 4. Are universal machine learning interatomic potentials (uMLIPs) a real alternative to classical interatomic potentials for the allotropes of 2D materials?
 
@@ -60,7 +62,7 @@ Window: last 14 days
 - Match: 标题匹配 machine learning interatomic potential; 近两周发布
 
 **中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 此外，它们在CPU上的计算成本与经典原子间势能的计算成本相比如何？
-**讨论重点：** 专用机器学习原子间势（sMLIP）在描述二维（2D）材料同素异形体方面表现不佳，表明其在该领域的迁移性有限。原子间势的比较通常侧重于计算与密度泛函理论（DFT）计算得出的数据集相比的平均绝对误差（MAE），而不是评估预测的物理正确性或其是否满足诺伊曼原理。 结合关键词看，阅读时应重点关注机器学习原子间势相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
+**讨论重点：** 专用机器学习原子间势（sMLIP）在描述二维（2D）材料同素异形体方面的表现不佳，这表明其在该领域的迁移性有限。原子间势的比较通常侧重于计算与密度泛函理论（DFT）计算得出的数据集相比的平均绝对误差（MAE），而不是评估预测的物理正确性或其是否满足诺依曼原理。 结合关键词看，阅读时应重点关注机器学习原子间势相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
 
 ### 5. Lattice Thermal Conductivity of MgO and the MgSiO$_3$ Polymorphs Bridgmanite and Post-Perovskite at Lower-Mantle Conditions Using Fine-Tuned MACE Potentials
 
@@ -72,8 +74,8 @@ Window: last 14 days
 - Score: 8.0
 - Match: 标题匹配 MACE potential; 近两周发布
 
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
-**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注MACE 势函数相关的自由能路径、相稳定性、热力学量的不确定性，以及势函数误差如何传递到宏观性质。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 在这里，我们用针对MgO、MgSiO3布里奇曼石（Pv）和MgSiO3后钙钛矿（PPv）的特定相、经过微调的MACE势能来替代这些评估。这些势能再现了所有三个相的DFT能量、力、应力、压力-体积关系和压缩态声子。对于 0 GPa 下的 MgO，在其他方面相同的输运计算中，将 MACE 力替换为 DFT 力，使 $κ_{\mathrm{latt}}$ 在 300 K 下变化 0.2%，在 2000 K 下变化 1.9%。 在相同的压力和温度下，PPv的导电性比Pv高44-55%，并且具有很强的各向异性，其中$κ_{[100]}/κ_{[010]}$的范围为1.7至2.1。准谐相界具有 $(7.4 \pm 0.1)$ MPa/K 的克拉贝龙斜率，并在 116.2 GPa 和 2660 K 处与模型地热线相交，在此处相变使硅酸盐导电率提高了 47%，达到 8.6 W/(m K)。 在核幔边界（CMB），基底热边界层的加热使MgO和PPv的导热率降低至37.3和6.7 W/(m K)。对于由80 vol%硅酸盐和20 vol% MgO组成的无铁聚集体，Hashin-Shtrikman界限为9.5-11.4 W/(m K)，其中包含了早期热流估算中使用的10 W/(m K)。密度-温度参数化为下地幔热模型提供了内在的端元参考。
+**讨论重点：** 准谐相界具有$(7.4 \pm 0.1)$ MPa/K的克拉佩龙斜率，并在116.2 GPa和2660 K处与模型地热线相交，在此处相变使硅酸盐导热率提高了47%，达到8.6 W/(m K)。线性化声子玻尔兹曼输运方程（LBTE）的直接解需要对每个热力学状态进行数千次密度泛函理论（DFT）力学评估。 结合关键词看，阅读时应重点关注MACE 势函数相关的自由能路径、相稳定性、热力学量的不确定性，以及势函数误差如何传递到宏观性质。
 
 ### 6. Comparative Molecular Dynamics Study of Initial Oxide Film Growth on Al, Mg, and Ti Using a Universal Neural Network Potential
 
@@ -85,8 +87,8 @@ Window: last 14 days
 - Score: 8.0
 - Match: 标题匹配 neural network potential; 近两周发布
 
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
-**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注神经网络势相关的有效模型参数、电子关联强度、相图边界以及可与实验对照的谱学或输运信号。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 所有金属氧化物的膜厚度均继续随模拟时间的对数成比例增加，这与卡夫雷拉-莫特理论一致。铝和钛的氧化物在表面生长，而镁的氧化物则在镁金属中生长。在氧化物中，Al、Mg和Ti的配位数分别约为4.4、4.3和5.2。
+**讨论重点：** 在许多金属（如Al和Ti）中，会自发形成氧化膜，该氧化膜可能是钝化的。我们使用通用神经网络势（NNP）通过分子动力学（MD）对三种主要轻质结构金属（Al、Mg和Ti）上的氧化膜形成进行了直接计算观察。 结合关键词看，阅读时应重点关注神经网络势相关的有效模型参数、电子关联强度、相图边界以及可与实验对照的谱学或输运信号。
 
 ### 7. OMNI-P3x universal neural network potential for large-scale computational photochemistry workflows
 
@@ -99,7 +101,7 @@ Window: last 14 days
 - Match: 标题匹配 neural network potential; 近两周发布
 
 **中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
-**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注神经网络势相关的第一性原理设置、对称性分析、能带或响应函数计算，以及这些量与可观测物性的对应关系。
+**讨论重点：** 计算光化学为新材料的设计和理解提供支持。我们通过筛选包含234,375个查尔文酮衍生物的组合库来展示其实用性，其中预训练模型执行基态几何优化，并无需额外的QM计算即可预测吸收特性。 结合关键词看，阅读时应重点关注神经网络势相关的第一性原理设置、对称性分析、能带或响应函数计算，以及这些量与可观测物性的对应关系。
 
 ### 8. Machine learning interatomic potentials and orientational defects in polymers
 
@@ -111,8 +113,8 @@ Window: last 14 days
 - Score: 8.0
 - Match: 标题匹配 machine learning interatomic potential
 
-**中文摘要：** 自动翻译暂不可用，以下为原文摘要：Photopolymerization of acrylated epoxidized soybean oil (AESO) is a convenient model of a self-organizing process in a soft, bio-based material: ultraviolet light starts a free-radical chain reaction, the growing network releases heat, and the mobility of molecular groups changes on several time scales at once. We follow this process from two sides. Experimentally, the real and imaginary parts of the dielectric permittivity of an AESO:VDM (1:0.5) mixture with 3 mol% of the photoinitiator DMPA were recorded at 500-5000 Hz under an intermittent on/off illumination protocol, and the resulting time series were analysed with a sliding-window Shannon entropy and the Grassberger-Procaccia correlation integral. Both measures show that short light pulses at the start of curing trigger strongly correlated, collective relaxation, which fades as the network forms, leaving only localized reorientations active. We describe these reorientations as orientational defects and quantify their energetics with the MACE-OFF23 machine learning interatomic potential, using relaxed dihedral scans of five rotational modes ($α$, $α/β$, $β$, $γ$, $δ$) of an AESO fragment. Compared with density functional theory (DFT) reference profiles, MACE reproduces the shape of all five profiles (Pearson $r=0.95$-$0.98$) and the hierarchy of barriers - from 2.9 eV for the constrained main-chain rotation, through 0.54-0.81 eV for the acrylate rotations, to 0.16-0.18 eV for the methyl and 0.06 eV for the hydroxyl rotation - while underestimating the barrier heights by 3-20%. A simple Arrhenius estimate shows that the acrylate rotations are the modes closest to the frequency window of the dielectric measurement.
-**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注机器学习原子间势相关的有效模型参数、电子关联强度、相图边界以及可与实验对照的谱学或输运信号。
+**中文摘要：** 丙烯酸化环氧化大豆油（AESO）的光聚合是软质生物基材料中自组织过程的一个方便模型：紫外线引发自由基链式反应，不断增长的网络释放热量，分子基团的迁移率在多个时间尺度上同时发生变化。我们从两个方面来跟踪这一过程。 QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 我们将这些重定向称为取向缺陷，并使用AESO片段的五种旋转模式（$α$、$α/β$、$β$、$γ$、$δ$）的弛豫二面角扫描，通过MACE-OFF23机器学习原子间势来量化其能量。 QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
+**讨论重点：** 丙烯酸化环氧化大豆油（AESO）的光聚合是软质生物基材料中自组织过程的一个方便模型：紫外线引发自由基链式反应，不断生长的网络释放热量，分子基团的迁移率在多个时间尺度上同时发生变化。我们从两个方面来跟踪这一过程。 结合关键词看，阅读时应重点关注机器学习原子间势相关的有效模型参数、电子关联强度、相图边界以及可与实验对照的谱学或输运信号。
 
 ### 9. Efficient Machine Learning Interatomic Potentials
 
