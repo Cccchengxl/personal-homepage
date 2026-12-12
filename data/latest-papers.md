@@ -1,14 +1,12 @@
 # Latest papers for 程旭丽
 
-Updated: 2026-12-11T13:20:26.962615+00:00
+Updated: 2026-12-12T13:29:01.559204+00:00
 Window: last 14 days
 
 ## Notes
 
-- arXiv query failed for 机器学习分子动力学模拟与热力学性质: The read operation timed out
+- arXiv query failed for 机器学习分子动力学模拟与热力学性质: HTTP Error 429: Unknown Error
 - 机器学习分子动力学模拟与热力学性质 kept previous papers because the current query returned 0 results.
-- arXiv query failed for 凝聚态物理强关联体系和多铁性质: The read operation timed out
-- 凝聚态物理强关联体系和多铁性质 kept previous papers because the current query returned 0 results.
 
 ## 机器学习分子动力学模拟与热力学性质
 
@@ -35,7 +33,7 @@ Window: last 14 days
 - Score: 14.0
 - Match: 标题匹配 deep potential molecular dynamics; 摘要匹配 DeepMD; 摘要匹配 DeePMD-kit
 
-**中文摘要：** 管理横向二维过渡金属二硫属化物 (TMD) 异质结构中界面的热流是下一代纳米电子和光电器件的关键挑战。为了解决这个问题，我们使用 DeePMD-kit 在密度泛函理论 (DFT) 数据上训练了深度学习原子间势 (DLP)，然后将其与非平衡分子动力学 (NEMD) 模拟配对，以研究横向 MoSe$_2$/MoS$_2$ 异质结构中的界面热导 (ITC)，同时考虑扶手椅和锯齿形界面方向。 我们训练的势与 DFT 能量、力和声子色散关系密切匹配，这证实了其热传输模拟的可靠性。检查从 10 到 40 nm 的电池长度并外推到无限长度，扶手椅界面显示出比之字形界面 (387 MW/m$^2$K) 更高的 ITC (473 MW/m$^2$K)，并且扶手椅界面在考虑的每个长度上都保持较高。随着温度升高，两者都会进一步增加。在 300 K 时，状态的振动密度在扶手椅界面处显示出比锯齿形界面处更大的声子谱重叠。 总之，这些结果为研究横向 TMD 异质结构中的热传输提供了坚实的机器学习框架，并将界面方向确定为控制这些结处散热的有效手段。
+**中文摘要：** 管理横向二维过渡金属二硫属化物 (TMD) 异质结构中界面的热流是下一代纳米电子和光电器件的关键挑战。为了解决这个问题，我们使用 DeePMD-kit 在密度泛函理论 (DFT) 数据上训练了深度学习原子间势 (DLP)，然后将其与非平衡分子动力学 (NEMD) 模拟配对，以研究横向 MoSe$_2$/MoS$_2$ 异质结构中的界面热导 (ITC)，同时考虑扶手椅和锯齿形界面方向。 我们训练的势与 DFT 能量、力和声子色散关系密切匹配，这证实了其热传输模拟的可靠性。检查从 10 到 40 nm 的电池长度并外推到无限长度，扶手椅界面显示出比之字形界面 (387 MW/m$^2$K) 更高的 ITC (473 MW/m$^2$K)，并且扶手椅界面在考虑的每个长度上都保持较高。随着温度升高，两者都会进一步增加。在 300 K 时，状态的振动密度在扶手椅界面处显示出比锯齿形界面处更大的声子谱重叠。 这些结果共同为研究横向TMD异质结构中的热传输提供了一个稳健的机器学习框架，并确定了界面取向是控制这些结处散热的有效手段。
 **讨论重点：** 为了解决这个问题，我们使用 DeePMD-kit 在密度泛函理论 (DFT) 数据上训练了深度学习原子间势 (DLP)，然后将其与非平衡分子动力学 (NEMD) 模拟配对，以研究横向 MoSe$_2$/MoS$_2$ 异质结构中的界面热导 (ITC)，同时考虑扶手椅和锯齿形界面方向。总之，这些结果为研究横向 TMD 异质结构中的热传输提供了坚实的机器学习框架，并将界面方向确定为控制这些结处散热的有效手段。 结合关键词看，阅读时应重点关注深度势分子动力学、DeepMD、DeePMD-kit相关的模拟体系、时间尺度、温度条件、动力学稳定性，以及有限温度性质对势函数质量的敏感性。
 
 ### 3. Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming
@@ -48,7 +46,7 @@ Window: last 14 days
 - Score: 13.0
 - Match: 标题匹配 machine learning molecular dynamics; 摘要匹配 machine learning interatomic potential; 近两周发布
 
-**中文摘要：** 电荷感知机器学习原子间势 (MLIP) 捕获长程静电和电响应，但在全局静电求解中保留神经激活会创建限制模拟规模的激活记忆墙。在这里，我们介绍 ERStream，一种用于学习电荷等变 MLIP 的 GPU 引擎，应用于一层和两层 MACE-ER 和 DPA4C-ER。 ERStream 在全局求解之前丢弃前向激活，然后在每个图块中重新具体化它们，将神经记忆限制在一个图块内，而不改变训练后的电位。 每一步都会评估远程力和玻恩有效电荷响应，单层 MACE-ER 在一台 NVIDIA B200 上可容纳 3 亿个水原子，在一台 RTX~5090 上可容纳 8100 万个水原子，而 8 个 GPU 对 210 万个原子溶剂化蛋白质实现了 7.8 倍的加速。这些模型仅接受能量和力的训练，可重现 SrTiO$_3$ 声子分裂和水团簇红外光谱。 ERStream 还运行显式溶剂蛋白质动力学、一千万个原子的孤立水滴和固液润湿。 去除这种激活记忆墙可以使集体静电、界面和场驱动现象的设备规模模拟达到常规原子建模的范围。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 每一步都会评估远程力和玻恩有效电荷响应，单层 MACE-ER 在一台 NVIDIA B200 上可容纳 3 亿个水原子，在一台 RTX~5090 上可容纳 8100 万个水原子，而 8 个 GPU 对 210 万个原子溶剂化蛋白质实现了 7.8 倍的加速。这些模型仅接受能量和力的训练，可重现 SrTiO$_3$ 声子分裂和水团簇红外光谱。 ERStream 还运行显式溶剂蛋白质动力学、一千万个原子的孤立水滴和固液润湿。 去除这种激活记忆墙可以使集体静电、界面和场驱动现象的设备规模模拟达到常规原子建模的范围。
 **讨论重点：** 在这里，我们介绍 ERStream，一种用于学习电荷等变 MLIP 的 GPU 引擎，应用于一层和两层 MACE-ER 和 DPA4C-ER。 ERStream 在全局求解之前丢弃前向激活，然后在每个图块中重新具体化它们，将神经记忆限制在一个图块内，而不改变训练后的电位。 结合关键词看，阅读时应重点关注机器学习分子动力学、机器学习原子间势相关的模拟体系、时间尺度、温度条件、动力学稳定性，以及有限温度性质对势函数质量的敏感性。
 
 ### 4. Are universal machine learning interatomic potentials (uMLIPs) a real alternative to classical interatomic potentials for the allotropes of 2D materials?
@@ -62,7 +60,7 @@ Window: last 14 days
 - Match: 标题匹配 machine learning interatomic potential; 近两周发布
 
 **中文摘要：** 专门的机器学习原子间势（sMLIP）在描述二维（2D）材料同素异形体方面表现不佳，表明该领域的可转移性有限。原子间势的比较通常侧重于根据密度泛函理论 (DFT) 计算得出的数据集计算平均绝对误差 (MAE)，而不是评估预测的物理正确性或它们是否满足诺依曼原理。通用机器学习原子间势（uMLIP）在这种情况下会表现得更好吗？ 此外，它们在 CPU 上的计算成本与经典原子间势的计算成本相比如何？
-**讨论重点：** 专门的机器学习原子间势（sMLIP）在描述二维（2D）材料同素异形体方面表现不佳，表明该领域的可转移性有限。原子间势的比较通常侧重于根据密度泛函理论 (DFT) 计算得出的数据集计算平均绝对误差 (MAE)，而不是评估预测的物理正确性或它们是否满足诺依曼原理。 结合关键词看，阅读时应重点关注机器学习原子间势相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
+**讨论重点：** 专用机器学习原子间势（sMLIP）在描述二维（2D）材料同素异形体方面表现不佳，表明其在该领域的迁移性有限。原子间势的比较通常侧重于计算与密度泛函理论 (DFT) 计算得出的数据集相比的平均绝对误差 (MAE)，而不是评估预测的物理正确性或其是否满足诺伊曼原理。 结合关键词看，阅读时应重点关注机器学习原子间势相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
 
 ### 5. Lattice Thermal Conductivity of MgO and the MgSiO$_3$ Polymorphs Bridgmanite and Post-Perovskite at Lower-Mantle Conditions Using Fine-Tuned MACE Potentials
 
@@ -113,7 +111,7 @@ Window: last 14 days
 - Score: 8.0
 - Match: 标题匹配 machine learning interatomic potential
 
-**中文摘要：** 丙烯酸酯环氧化大豆油 (AESO) 的光聚合是一种柔软的生物基材料中自组织过程的便捷模型：紫外线引发自由基链式反应，不断增长的网络释放热量，分子团的迁移率同时在多个时间尺度上发生变化。我们从两个方面跟踪这个过程。 实验上，在间歇开/关照明方案下，以 500-5000 Hz 的频率记录了含有 3 mol% 光引发剂 DMPA 的 AESO:VDM (1:0.5) 混合物的介电常数的实部和虚部，并使用滑动窗口香农熵和 Grassberger-Procaccia 相关积分对所得时间序列进行了分析。这两项测量都表明，固化开始时的短光脉冲会触发强相关的集体松弛，这种松弛会随着网络的形成而消失，只留下局部重新定向活跃。 我们将这些重新定向描述为方向缺陷，并使用 AESO 片段的五种旋转模式（$α$、$α/β$、$β$、$γ$、$δ$）的松弛二面角扫描，通过 MACE-OFF23 机器学习原子间势来量化其能量。 与密度泛函理论 (DFT) 参考曲线相比，MACE 再现了所有五个曲线的形状 (Pearson $r=0.95$-$0.98$) 和势垒层次 - 从受约束主链旋转的 2.9 eV，通过丙烯酸酯旋转的 0.54-0.81 eV，到甲基的 0.16-0.18 eV 和羟基旋转的 0.06 eV - 而低估势垒高度 3-20%。简单的阿伦尼乌斯估计表明，丙烯酸酯旋转是最接近介电测量频率窗口的模式。
+**中文摘要：** 丙烯酸化环氧化大豆油（AESO）的光聚合是一种软质生物基材料中自组织过程的便捷模型：紫外线引发自由基链式反应，不断生长的网络释放热量，分子基团的迁移性在多个时间尺度上同时发生变化。我们从两个方面来跟踪这一过程。 实验上，在间歇开/关照明方案下，以 500-5000 Hz 的频率记录了含有 3 mol% 光引发剂 DMPA 的 AESO:VDM (1:0.5) 混合物的介电常数的实部和虚部，并使用滑动窗口香农熵和 Grassberger-Procaccia 相关积分对所得时间序列进行了分析。这两项测量都表明，固化开始时的短光脉冲会触发强相关的集体松弛，这种松弛会随着网络的形成而消失，只留下局部重新定向活跃。 我们将这些重定向称为取向缺陷，并使用AESO片段的五种旋转模式（$α$、$α/β$、$β$、$γ$、$δ$）的弛豫二面角扫描，通过MACE-OFF23机器学习原子间势来量化其能量。 与密度泛函理论 (DFT) 参考曲线相比，MACE 再现了所有五个曲线的形状 (Pearson $r=0.95$-$0.98$) 和势垒层次 - 从受约束主链旋转的 2.9 eV，通过丙烯酸酯旋转的 0.54-0.81 eV，到甲基的 0.16-0.18 eV 和羟基旋转的 0.06 eV - 而低估势垒高度 3-20%。简单的阿伦尼乌斯估计表明，丙烯酸酯旋转是最接近介电测量频率窗口的模式。
 **讨论重点：** 丙烯酸酯环氧化大豆油 (AESO) 的光聚合是一种柔软的生物基材料中自组织过程的便捷模型：紫外线引发自由基链式反应，不断增长的网络释放热量，分子团的迁移率同时在多个时间尺度上发生变化。我们从两个方面跟踪这个过程。 结合关键词看，阅读时应重点关注机器学习原子间势相关的有效模型参数、电子关联强度、相图边界以及可与实验对照的谱学或输运信号。
 
 ### 9. Efficient Machine Learning Interatomic Potentials
@@ -126,7 +124,7 @@ Window: last 14 days
 - Score: 8.0
 - Match: 标题匹配 machine learning interatomic potential
 
-**中文摘要：** 机器学习原子间势 (MLIP) 的精度接近量子力学参考计算，而成本仅为其一小部分。效率是多层投资计划的目的，但高效多层投资计划的策略尚未得到系统的审查。本次审查以效率为指导方针。为了在共同基础上比较 MLIP，我们用完整的基础扩展、原子簇扩展 (ACE) 及其图泛化 (GRACE) 来表示它们。该展开式是规范的，由单粒子函数的乘积构建。 经典的原子间势（例如嵌入原子方法）和许多现代 MLIP（包括等变变压器）可以在此展开中表示。因此，MLIP 架构的许多明显多样性反映了如何处理非线性、层耦合和优化，而不是模型可以表示哪些交互。我们展示了 MLIP 的成本如何在系统规模上以及在张量分解的固定秩下在模型复杂度上变得线性，并且我们讨论了机器学习的作用，它提供了非线性参数化和优化。 由于效率仅在给定精度下才有意义，因此我们还比较了精度和成本。在 Matbench Discovery 排行榜上，三到五层的模型接近更深层次模型的精度，而一个基础（沿着误差和速度的 Pareto 前沿截断）的成本跨越两个数量级以上。最终，训练数据决定了任何 MLIP 的质量。
+**中文摘要：** 机器学习原子间势 (MLIP) 的精度接近量子力学参考计算，而成本仅为其一小部分。效率是多层投资计划的目的，但高效多层投资计划的策略尚未得到系统的审查。本次审查以效率为指导方针。为了在共同基础上比较 MLIP，我们用完整的基础扩展、原子簇扩展 (ACE) 及其图泛化 (GRACE) 来表示它们。该展开式是规范的，由单粒子函数的乘积构建。 QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 由于效率仅在给定精度下才有意义，因此我们还比较了精度和成本。在 Matbench Discovery 排行榜上，三到五层的模型接近更深层次模型的精度，而一个基础（沿着误差和速度的 Pareto 前沿截断）的成本跨越两个数量级以上。最终，训练数据决定了任何 MLIP 的质量。
 **讨论重点：** 经典的原子间势（例如嵌入原子方法）和许多现代 MLIP（包括等变变压器）可以在此展开中表示。效率是多层投资计划的目的，但高效多层投资计划的策略尚未得到系统的审查。 结合关键词看，阅读时应重点关注机器学习原子间势相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
 
 ### 10. Computing hydration free energies and crystalline solubility of drug-like molecules with MACE
@@ -139,137 +137,137 @@ Window: last 14 days
 - Score: 4.0
 - Match: 摘要匹配 machine learning interatomic potential; 近两周发布
 
-**中文摘要：** 准确预测热力学溶解度对于药物发现至关重要，它会影响口服生物利用度并推动配方化学决策。内在溶解度的第一性原理计算提供了对现有的直接数据驱动预测器实现卓越泛化的潜力，这些预测器在训练分布之外通常会遭受显着的性能下降。 虽然自由能扰动计算提供了一个严格的框架来估计这些量，但它们的准确性通常受到所使用的经验力场的质量的限制。在这项工作中，我们提出了一个由机器学习原子间势 MACE 系列驱动的计算工作流程，用于计算中性类药物分子的溶解度。 我们引入了 $λ$-MACE，这是一种针对凝聚相自由能计算进行优化的潜在方法，它能够以实验精度对 FreeSolv 数据库中的 70 种化合物的评估集进行水合自由能计算，这些化合物是根据与药物化学的相关性而选择的。我们进一步将这些水合自由能计算与升华自由能计算结合起来，在已知的实验晶体结构的情况下，预测另外一组 10 种化合物的晶体溶解度。 我们的每个计算分支都实现了最先进的性能，水合分支具有实验精度，升华分支的精度可与行业标准 DFT 相媲美。然而，结合两条腿后的总体误差导致精度为 1.53 个对数单位。这明显高于实验精度（0.17-0.6 对数单位）。缩小这一差距将需要每条腿的精度大大提高，约为化学精度的一半（0.5 kcal/mol），而晶体热力学是剩下的最困难的挑战。
+**中文摘要：** 准确预测热力学溶解度对于药物发现至关重要，它会影响口服生物利用度并推动配方化学决策。内在溶解度的第一性原理计算提供了对现有的直接数据驱动预测器实现卓越泛化的潜力，这些预测器在训练分布之外通常会遭受显着的性能下降。 虽然自由能微扰计算为估算这些量提供了一个严谨的框架，但其准确性通常受所用经验力场的质量限制。在本文中，我们介绍了一种由MACE系列机器学习原子间势驱动的计算工作流程，用于计算中性类药物分子的溶解度。 我们引入了 $λ$-MACE，这是一种针对凝聚相自由能计算进行优化的潜在方法，它能够以实验精度对 FreeSolv 数据库中的 70 种化合物的评估集进行水合自由能计算，这些化合物是根据与药物化学的相关性而选择的。我们进一步将这些水合自由能计算与升华自由能计算结合起来，在已知的实验晶体结构的情况下，预测另外一组 10 种化合物的晶体溶解度。 我们的每个计算分支都实现了最先进的性能，水合分支具有实验精度，升华分支的精度可与行业标准 DFT 相媲美。然而，结合两条腿后的总体误差导致精度为 1.53 个对数单位。这明显高于实验精度（0.17-0.6 对数单位）。缩小这一差距将需要每条腿的精度大大提高，约为化学精度的一半（0.5 kcal/mol），而晶体热力学是剩下的最困难的挑战。
 **讨论重点：** 在这项工作中，我们提出了一个由机器学习原子间势 MACE 系列驱动的计算工作流程，用于计算中性类药物分子的溶解度。虽然自由能扰动计算提供了一个严格的框架来估计这些量，但它们的准确性通常受到所使用的经验力场的质量的限制。 结合关键词看，阅读时应重点关注机器学习原子间势相关的自由能路径、相稳定性、热力学量的不确定性，以及势函数误差如何传递到宏观性质。
 
 ## 凝聚态物理强关联体系和多铁性质
 
-### 1. Weak ferromagnetism in altermagnets with hexagonal structure
+### 1. Triplet Pairing in an Altermagnetic Hubbard Model for Ultracold Atoms
 
 - Source: arXiv
-- Date: 2026-12-07T10:49:15Z
-- Venue: cond-mat.str-el
-- Authors: Vladimir P. Mineev
-- Link: https://arxiv.org/abs/2612.10818v1
-- Score: 31.0
-- Match: 标题匹配 ferromagnetism; 摘要匹配 altermagnetic; 标题匹配 altermagnet; 摘要匹配 altermagnetic materials
+- Date: 2026-12-09T04:12:52Z
+- Venue: cond-mat.supr-con, cond-mat.quant-gas, cond-mat.str-el
+- Authors: Tao Cheng, Wei-Jian Liang, Jian-Jian Miao, Wei-Qiang Chen
+- Link: https://arxiv.org/abs/2612.14288v1
+- Score: 29.0
+- Match: 标题匹配 Hubbard model; 标题匹配 altermagnetic; 标题匹配 altermagnet; 最近 3 天发布
 
-**中文摘要：** 考虑了交变磁材料中出现弱铁磁态的问题。为此，研究了六方化合物FeS、CrSb和MnTe中三种反铁磁态的晶体对称性。它们都具有动量依赖的电子能带分裂，这是交磁态的特殊性质。其中一种在 FeS 中实现的具有弱铁磁磁化强度。该状态相应的贝里曲率甚至是动量的函数，这使得在没有外部磁场的情况下可能产生自发霍尔效应。
-**讨论重点：** 考虑了交变磁材料中出现弱铁磁态的问题。为此，研究了六方化合物FeS、CrSb和MnTe中三种反铁磁态的晶体对称性。 结合关键词看，阅读时应重点关注铁磁性、交变磁性、交变磁性材料相关的交变磁性的对称性来源、动量空间自旋劈裂，以及这些特征如何影响输运、光学或磁动力学响应。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注Hubbard 模型、交变磁性相关的交变磁性的对称性来源、动量空间自旋劈裂，以及这些特征如何影响输运、光学或磁动力学响应。
 
-### 2. Structural Control of Altermagnetic Wave Symmetry in Two-Dimensional Perovskites
+### 2. Altermagnetic Superlattice: Imaging Real-Space Spin Signatures
 
 - Source: arXiv
-- Date: 2026-12-04T18:54:13Z
-- Venue: cond-mat.mtrl-sci
-- Authors: Ke Ji, Yu Xie, Xiaofan Shen, Junting Zhang, Milorad V. Milošević
-- Link: https://arxiv.org/abs/2612.07963v1
+- Date: 2026-12-10T14:22:37Z
+- Venue: cond-mat.mes-hall
+- Authors: Xing-Yao Guo, Xizhi Fu, Jin-Xin Hu
+- Link: https://arxiv.org/abs/2612.16822v1
+- Score: 27.0
+- Match: 摘要匹配 altermagnetism; 标题匹配 altermagnetic; 标题匹配 altermagnet; 最近 3 天发布
+
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 这种介观图案提供了一种通过自旋极化扫描隧道显微镜识别交替磁序的新途径，而无需分辨原子尺度的磁性子晶格。除了这种平衡自旋特征外，通过空间均匀的照射，还可以在交替磁性超晶格中诱导出局部自旋光电流。根据光的偏振，这些自旋光电流形成独特的空间织构，包括新颖的纳米级涡旋。 因此，我们的结果确立了人工超晶格作为在实空间识别交错磁序和光学控制自旋电流织构的平台。
+**讨论重点：** 交错磁性的特点是独特的动量依赖性自旋劈裂，但在二维材料中识别其实空间特征仍然具有挑战性。在本文中，我们展示了通过使交错磁体受到静电超晶格势的作用，可以将动量相关的自旋劈裂转换为介观实空间指纹。 结合关键词看，阅读时应重点关注交变磁性相关的交变磁性的对称性来源、动量空间自旋劈裂，以及这些特征如何影响输运、光学或磁动力学响应。
+
+### 3. Altermagnetic Fermi superfluids at the BEC-BCS crossover
+
+- Source: arXiv
+- Date: 2026-12-09T10:05:32Z
+- Venue: cond-mat.quant-gas, cond-mat.supr-con
+- Authors: Xia-Ji Liu, Hui Hu
+- Link: https://arxiv.org/abs/2612.14704v1
 - Score: 25.0
 - Match: 摘要匹配 altermagnetism; 标题匹配 altermagnetic; 标题匹配 altermagnet; 最近 3 天发布
 
-**中文摘要：** 交变磁学将补偿磁化与动量相关的自旋分裂相结合。我们在这里建立了单层钙钛矿的对称规则——八面体旋转支持 g 波交变磁性，而旋转与倾斜的耦合可以产生 d 波顺序。 \textit{Ab initio} 计算在候选氧化物和氟化物中验证了这一规则，并预测了应变驱动的相变。我们表明，双轴应变在 g 波和 d 波状态之间切换 Ca$_2$MnO$_4$，而较大的拉伸应变有利于条纹反铁磁和铁磁有序。 对于所研究的多层堆叠和磁性配置，我们推导了交变磁分裂持续存在的条件。总之，这些结果将晶格畸变对称性确立为控制二维材料中交变磁自旋分裂的设计原理。
-**讨论重点：** 总之，这些结果将晶格畸变对称性确立为控制二维材料中交变磁自旋分裂的设计原理。我们在这里建立了单层钙钛矿的对称规则——八面体旋转支持 g 波交变磁性，而旋转与倾斜的耦合可以产生 d 波顺序。 \textit{Ab initio} 计算在候选氧化物和氟化物中验证了这一规则，并预测了应变驱动的相变。 结合关键词看，阅读时应重点关注交变磁性相关的交变磁性的对称性来源、动量空间自旋劈裂，以及这些特征如何影响输运、光学或磁动力学响应。
+**中文摘要：** 自动翻译暂不可用，以下为原文摘要：We investigate the zero-temperature phase diagram of a two-dimensional $s$-wave Fermi superfluid with $d$-wave altermagnetic spin splitting across the BEC-BCS crossover, using Gaussian pair-fluctuation theory beyond mean-field. We predict a remarkably broad stability window for the inhomogeneous Fulde-Ferrell-Larkin-Ovchinnikov (FFLO) superfluid, which emerges beyond a critical altermagnetic coupling $λ_{c}$ and extends from the BCS regime into the crossover region. The instability of the uniform superfluid is driven by two distinct mechanisms: quasiparticle gap closing on the BCS side and softening of a finite-momentum roton minimum in the Goldstone-mode dispersion near the crossover. Both are unified by the Landau criterion, according to which the critical superfluid velocity vanishes at $λ_{c}$ through either fermionic or collective excitations. At weak attraction, the FFLO phase terminates at a second critical coupling $λ_{\mathrm{FFLO}}$, beyond which the system becomes normal. Remarkably, for sufficiently strong altermagnetic coupling, a re-entrant FFLO phase emerges, enclosing a pocket of normal state on the BCS side. We further show that altermagnetism substantially reshapes the equation of state, with modest effects in the BCS regime but pronounced changes near unitarity and on the BEC side, where the effective mass of composite bosons is enhanced.
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注交变磁性相关的交变磁性的对称性来源、动量空间自旋劈裂，以及这些特征如何影响输运、光学或磁动力学响应。
 
-### 3. Néel and Mott transitions in the two-orbital Honeycomb Hubbard Model: role of Hund's coupling and next-nearest-neighbor hopping
-
-- Source: arXiv
-- Date: 2026-12-07T13:16:38Z
-- Venue: cond-mat.str-el
-- Authors: Youssra Anene, Matteo Crispino, Luca de' Medici, Lorenzo Fratino
-- Link: https://arxiv.org/abs/2612.11031v1
-- Score: 18.0
-- Match: 标题匹配 Hubbard model; 最近 3 天发布
-
-**中文摘要：** 我们使用从自旋平均场理论研究了亨德耦合和次近邻跳跃 $t'$ 对蜂窝晶格上半填充双轨道哈伯德模型中竞争莫特和反铁磁相的影响。我们构建了莫特跃迁和尼尔跃迁相对于 $t'$ 的关键相互作用的相图，这是一种打破粒子空穴对称性并在强耦合状态下破坏尼尔序的跳跃。 我们观察到，在 $t'/t=1/3$ 处的 Lifshitz 转变以下，顺磁和反铁磁解对 $t'$ 不敏感，而对于 $t'/t>1/3$，莫特和尼尔转变的关键相互作用都会增加。相反，增加洪德耦合会减少两个转变的关键相互作用，而不改变莫特转变对 $t'$ 的响应。 我们还表明，在没有亨德耦合的情况下，半金属到反铁磁体的转变是一阶的，实现了顺磁半金属和反铁磁绝缘体之间的共存区域；有限洪德耦合使过渡连续，而大的 $t'$ 使其再次一阶。
-**讨论重点：** 我们构建了莫特跃迁和尼尔跃迁相对于 $t'$ 的关键相互作用的相图，这是一种打破粒子空穴对称性并在强耦合状态下破坏尼尔序的跳跃。我们使用从自旋平均场理论研究了亨德耦合和次近邻跳跃 $t'$ 对蜂窝晶格上半填充双轨道哈伯德模型中竞争莫特和反铁磁相的影响。 结合关键词看，阅读时应重点关注Hubbard 模型相关的有效模型参数、电子关联强度、相图边界以及可与实验对照的谱学或输运信号。
-
-### 4. Néel-vector control of Majorana edge modes and transport in altermagnet-superconductor hybrids
+### 4. Topological altermagnetism in K$_3$Fe$_2$Se$_4$
 
 - Source: arXiv
-- Date: 2026-12-07T13:01:39Z
-- Venue: cond-mat.mes-hall, cond-mat.supr-con
-- Authors: Dawid Bugajewski, Tomasz Dietl, Jakub Tworzydło
-- Link: https://arxiv.org/abs/2612.11006v1
+- Date: 2026-12-10T05:52:42Z
+- Venue: cond-mat.mtrl-sci, cond-mat.mes-hall
+- Authors: Takahiro Misawa, Kota Ido, Takashi Koretsune
+- Link: https://arxiv.org/abs/2612.16170v1
+- Score: 23.0
+- Match: 标题匹配 altermagnetism; 标题匹配 altermagnet; 最近 3 天发布
+
+**中文摘要：** 自动翻译暂不可用，以下为原文摘要：Altermagnets, collinear antiferromagnets whose electronic bands show momentum-dependent spin splitting without spin-orbit coupling, have attracted much interest because they exhibit ferromagnet-like responses despite zero net magnetization. Since they are defined without spin-orbit coupling, whereas topological insulators usually rely on it, altermagnets seem incompatible with topological insulating states. Here, by ab initio calculations, we show that the block-type antiferromagnet K$_3$Fe$_2$Se$_4$, in its collinear limit, hosts both altermagnetism and nontrivial band topology characterized by a quantized spin-resolved Zak phase. A key to realizing this coexistence is the emergent spin-polarized Su-Schrieffer-Heeger chain induced by the block-type antiferromagnetic order. Consequently, spin-polarized edge states appear when the chains are cut at the long Fe-Fe bonds. We confirm that the spin splitting and edge states remain nearly unchanged under the experimentally observed canting. Our findings identify collinear block order as a route to the coexistence of nontrivial band topology and altermagnetism.
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注交变磁性相关的交变磁性的对称性来源、动量空间自旋劈裂，以及这些特征如何影响输运、光学或磁动力学响应。
+
+### 5. Magnetocrystalline anisotropy and Néel vector reorientation driven by first-order spin-orbit splitting in p-type altermagnetic $α$-MnTe
+
+- Source: arXiv
+- Date: 2026-12-09T14:18:27Z
+- Venue: cond-mat.mtrl-sci, cond-mat.str-el
+- Authors: Oleg Rubel, Marine Balanant, Xavier Rocquefelte
+- Link: https://arxiv.org/abs/2612.15045v1
+- Score: 23.0
+- Match: 标题匹配 altermagnetic; 标题匹配 altermagnet; 最近 3 天发布
+
+**中文摘要：** 自动翻译暂不可用，以下为原文摘要：$α$-MnTe is an altermagnet with a small spontaneous anomalous Hall conductivity, and hole doping has been proposed as a way to enhance it. Li doping, however, turns the Néel vector from the basal plane to the $c$ axis, where symmetry forbids the anomalous Hall effect. We show that this reorientation comes from the first-order spin-orbit splitting of the degenerate top of the valence band at the $A$ point. When the Néel vector turns to the $c$ axis, the valence band edge rises by 0.25 eV. Li on Mn sites acts as an acceptor that shifts the Fermi energy rigidly into the valence band, and each hole lowers the energy of this orientation by up to the same amount, enough to turn the Néel vector already at a few $10^{19}$ cm$^{-3}$. Symmetry arguments show that, by the same mechanism, doping an insulating compensated collinear magnet whose band edge is an orbital doublet protected by a rotation axis of order three or higher favours a Néel vector along this axis, where the anomalous Hall effect is forbidden.
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注交变磁性相关的交变磁性的对称性来源、动量空间自旋劈裂，以及这些特征如何影响输运、光学或磁动力学响应。
+
+### 6. Classical algorithms for quantum many-body systems in equilibrium
+
+- Source: arXiv
+- Date: 2026-12-09T18:41:27Z
+- Venue: quant-ph, cond-mat.str-el
+- Authors: Naixu Guo, Bin Cheng, Patrick Rebentrost, Feng Pan
+- Link: https://arxiv.org/abs/2612.15446v1
+- Score: 19.0
+- Match: 摘要匹配 tensor network; 标题匹配 quantum many-body; 最近 3 天发布
+
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注张量网络、量子多体相关的新方法的假设、训练或计算流程、适用体系，以及与已有方法相比的优势和局限。
+
+### 7. Observation of lattice superfluidity in the 3D attractive fermionic Hubbard model
+
+- Source: arXiv
+- Date: 2026-12-08T15:58:26Z
+- Venue: cond-mat.quant-gas, cond-mat.str-el, cond-mat.supr-con
+- Authors: De-Zhi Zhu, Yan-Song Zhu, Yu-Feng Song, Yu-Xuan Wang, Hao-Nan Sun, Si-Yuan Chen
+- Link: https://arxiv.org/abs/2612.13419v1
 - Score: 18.0
+- Match: 标题匹配 Hubbard model; 摘要匹配 high-temperature superconductivity; 最近 3 天发布
+
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注Hubbard 模型、高温超导相关的有效模型参数、电子关联强度、相图边界以及可与实验对照的谱学或输运信号。
+
+### 8. Symmetry-driven Multipiezo Effect with Five Coexisting Responses in Janus Cr2XYO Altermagnets
+
+- Source: arXiv
+- Date: 2026-12-10T10:11:39Z
+- Venue: cond-mat.mtrl-sci
+- Authors: Kai Cheng, Liuzhen He, Sandong Guo, Yan Su, Xue Jiang, Jijun Zhao
+- Link: https://arxiv.org/abs/2612.16484v1
+- Score: 16.0
 - Match: 标题匹配 altermagnet; 最近 3 天发布
 
-**中文摘要：** 交变磁体-超导混合体是无需外部磁场即可实现马约拉纳边缘模式的有前景的平台，因为它们将自旋分裂电子​​能带与零净磁化结合在一起。我们研究了尼尔矢量 $\mathbf{N}$ 的方向如何影响具有各向异性跳跃、Rashba 自旋轨道耦合和邻近感应 s 波超导的二维 d 波交替磁体的拓扑边缘状态。 旋转尼尔矢量可以反转一个零动量马约拉纳边缘模式的手性，并在有限动量下创建一对额外的与粒子空穴相关的零能量交叉。这种边界重建将带中零能量边缘交叉的数量从两个改变为四个，而块体仍然有间隙并且其陈数保持不变。 我们确定了弹道热导和电导中的相应特征，包括一通道和两通道热尺度之间的交叉、强方向性电响应以及作为尼尔矢量方向函数的法布里-珀罗型振荡。这些结果将尼尔矢量确立为交流磁体-超导混合体中马约拉纳边缘模式的控制参数，并提供边界重建的传输特征。
-**讨论重点：** 我们研究了尼尔矢量 $\mathbf{N}$ 的方向如何影响具有各向异性跳跃、Rashba 自旋轨道耦合和邻近感应 s 波超导的二维 d 波交替磁体的拓扑边缘状态。旋转尼尔矢量可以反转一个零动量马约拉纳边缘模式的手性，并在有限动量下创建一对额外的与粒子空穴相关的零能量交叉。 结合关键词看，阅读时应重点关注交变磁性相关的交变磁性的对称性来源、动量空间自旋劈裂，以及这些特征如何影响输运、光学或磁动力学响应。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
+**讨论重点：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 结合关键词看，阅读时应重点关注交变磁性相关的交变磁性的对称性来源、动量空间自旋劈裂，以及这些特征如何影响输运、光学或磁动力学响应。
 
-### 5. Topological defects in altermagnets in three dimensions
-
-- Source: arXiv
-- Date: 2026-12-04T22:09:58Z
-- Venue: cond-mat.str-el, cond-mat.mtrl-sci, math-ph
-- Authors: Ishaan U. Patel, Jeffrey C. Y. Teo
-- Link: https://arxiv.org/abs/2612.08362v1
-- Score: 18.0
-- Match: 摘要匹配 altermagnetic; 标题匹配 altermagnet; 最近 3 天发布
-
-**中文摘要：** 我们对连续向列相交磁体的经典朗道理论中的拓扑缺陷进行了三维分类。非常规磁序保留了空间平移和反转，但打破了旋转和时间反转对称性。它在微扰极限内具有消失的净自旋磁化强度。我们重点关注交流磁体的（自旋 1）三重态、（自旋 2）四极和（自旋 3）八极相，其中序参数最小化电子自旋和动量的耦合。我们展示了所有有序相及其相应的旋转稳定剂子组。 我们对所有空间拓扑缺陷进行了完全分类，其中交变磁序参数的空间调制无法连续消除。这包括磁畴壁、涡旋、单极子，以及周期性通量周期、斯格明子和霍普芬子的拓扑纹理。我们通过分析和数值方法解决了其中一些缺陷和纹理的能量稳定性和有利性。特别是，我们得出了四极和八极交变磁体中自旋流受限涡流的稳定解。 通过允许朗道能量中的特定拓扑项，我们预测了周期性斯格明子和霍普菲子晶格的出现。
-**讨论重点：** 我们展示了所有有序相及其相应的旋转稳定剂子组。非常规磁序保留了空间平移和反转，但打破了旋转和时间反转对称性。 结合关键词看，阅读时应重点关注交变磁性相关的交变磁性的对称性来源、动量空间自旋劈裂，以及这些特征如何影响输运、光学或磁动力学响应。
-
-### 6. Cavity-Induced Enhancement of Singlet Pairing in a One-Dimensional Extended Hubbard Model
+### 9. Orientation-dependent interfacial ferroelectricity coupled to superconductivity at LaAlO3/KTaO3 interfaces
 
 - Source: arXiv
-- Date: 2026-12-06T01:37:29Z
-- Venue: cond-mat.str-el, cond-mat.supr-con, quant-ph
-- Authors: Haoyuan Shi, Henry Margasak, Juan José Mendoza-Arenas
-- Link: https://arxiv.org/abs/2612.09299v1
+- Date: 2026-12-10T08:00:14Z
+- Venue: cond-mat.supr-con
+- Authors: M. D. Dong, M. Qin, J. D. Xu, X. X. Yang, X. B. Cheng, Q. M. Chen
+- Link: https://arxiv.org/abs/2612.16301v1
 - Score: 16.0
-- Match: 标题匹配 Hubbard model; 最近 3 天发布
+- Match: 标题匹配 ferroelectricity; 最近 3 天发布
 
-**中文摘要：** 将量子物质嵌入光腔中，可以通过光的量子涨落来操纵相关电子系统中的有序相。然而，电子-光子耦合在多大程度上改变了此类系统中的超导相关性，以及控制这种改变的机制的性质仍然是悬而未决的问题。在这里，我们使用矩阵积态来模拟半填充一维扩展哈伯德模型在其单态超导相中的基态，耦合到单模腔。 我们表明，电子-光子耦合增强了单线态配对相关性，正如电荷卢廷格参数的增加所反映的那样，其增强程度随着耦合和腔频率的增加而增加。除了随腔频率增加的临界耦合之外，卢廷格液体描述不再成立。分析处理揭示了配对相关性增强的机制：空腔引起的电子跳跃重整化，这解释了其对耦合强度和空腔频率的依赖性。 我们的结果为开发控制量子材料电子特性的新策略提供了理论见解。
-**讨论重点：** 在这里，我们使用矩阵积态来模拟半填充一维扩展哈伯德模型在其单态超导相中的基态，耦合到单模腔。然而，电子-光子耦合在多大程度上改变了此类系统中的超导相关性，以及控制这种改变的机制的性质仍然是悬而未决的问题。 结合关键词看，阅读时应重点关注Hubbard 模型相关的有效模型参数、电子关联强度、相图边界以及可与实验对照的谱学或输运信号。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
+**讨论重点：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 结合关键词看，阅读时应重点关注铁电性相关的极化翻转、磁电耦合、自旋-晶格耦合以及多铁序参量之间的相互制约。
 
-### 7. TensorMC: a Python library for tensor network calculations with Monte Carlo methods
+### 10. Generalized quantum geometric rectifier with auxiliary fields
 
 - Source: arXiv
-- Date: 2026-12-05T06:46:16Z
-- Venue: cond-mat.str-el, physics.comp-ph, quant-ph
-- Authors: Yantao Wu
-- Link: https://arxiv.org/abs/2612.08627v1
+- Date: 2026-12-10T08:03:39Z
+- Venue: cond-mat.mes-hall
+- Authors: Timsy T. Lin, Zhi-Chun Ouyang, Jin-Xin Hu, K. T. Law
+- Link: https://arxiv.org/abs/2612.16304v1
 - Score: 15.0
-- Match: 标题匹配 tensor network; 最近 3 天发布
+- Match: 摘要匹配 altermagnetic; 摘要匹配 altermagnet; 最近 3 天发布
 
-**中文摘要：** TensorMC 是一个基于 JAX 的 Python 库，用于强相关晶格模型的基态和时间演化的数值模拟。它使用张量网络状态，特别是投影纠缠对状态，作为波函数 ansatz 来执行变分蒙特卡罗 (VMC) 计算。采样是使用多个马尔可夫链与批处理张量并行完成的，设计为在 GPU 上运行。玻色子、费米子和规范不变 ansätze 共享一个通用的 VMC 驱动程序。 该图书馆附带了一套纸质复制项目，每个项目都根据独立的精确基准进行交叉检查，为人工智能代理提供学习材料和背景。
-**讨论重点：** 该图书馆附带了一套纸质复制项目，每个项目都根据独立的精确基准进行交叉检查，为人工智能代理提供学习材料和背景。它使用张量网络状态，特别是投影纠缠对状态，作为波函数 ansatz 来执行变分蒙特卡罗 (VMC) 计算。 结合关键词看，阅读时应重点关注张量网络相关的有效模型参数、电子关联强度、相图边界以及可与实验对照的谱学或输运信号。
-
-### 8. Scaling of Symmetry-Informed Autoregressive Neural Networks for the Low-Temperature Doped Hubbard Model
-
-- Source: arXiv
-- Date: 2026-12-04T10:16:36Z
-- Venue: cond-mat.str-el, cs.LG, hep-lat
-- Authors: Janik Kreit, Dominic Schuh, Lena Funcke
-- Link: https://arxiv.org/abs/2612.07215v1
-- Score: 15.0
-- Match: 标题匹配 Hubbard model; 最近 3 天发布
-
-**中文摘要：** 我们为掺杂哈伯德模型的离散辅助场公式构建了一个自回归神经网络，该模型利用了基础作用的对称性。我们第一次使用生成模型，在具有 $24\,000$ 时空位点的晶格上计算高达 $β=100$ 的逆温度下的电荷。 尽管对称性将训练步骤数从 $\mathcal{O}(N_x^{3.95(12)})$ 提高到 $\mathcal{O}(N_x^{1.73(4)})$，但有效样本量在低温下随着网络参数的数量而饱和，我们认为这是大规模模拟的主要障碍。
-**讨论重点：** 我们为掺杂哈伯德模型的离散辅助场公式构建了一个自回归神经网络，该模型利用了基础作用的对称性。我们第一次使用生成模型，在具有 $24\,000$ 时空位点的晶格上计算高达 $β=100$ 的逆温度下的电荷。 结合关键词看，阅读时应重点关注Hubbard 模型相关的有效模型参数、电子关联强度、相图边界以及可与实验对照的谱学或输运信号。
-
-### 9. Propagator Backflow: Fermionic Wave Functions from Configuration-Conditioned Imaginary-Time Evolution
-
-- Source: arXiv
-- Date: 2026-12-07T15:28:37Z
-- Venue: cond-mat.str-el
-- Authors: Zhaochen Liu, Lu Zhang
-- Link: https://arxiv.org/abs/2612.11302v1
-- Score: 14.0
-- Match: 摘要匹配 Hubbard model; 最近 3 天发布
-
-**中文摘要：** 我们引入了传播器回流，其中平均场状态在虚时间内传播，交互作用被评估配置的哈特里场所取代。每个振幅都是一个行列式，其轨道取决于构型。使该字段成为所有站点共享的本地环境的学习函数，定义了变分层次结构。 对于 $U/t=8$ 和空穴掺杂 $1/8$ 的哈伯德模型，现场 Hartree 场已经给出了比贾斯特罗回流状态更低的能量，并且学习的局部场在已发布的最低变分能量的 $0.4$ 到 $0.9\%$ 范围内。在 $U/t=6$ 和 8 的半填充状态下，优化的平均场状态接近仅带有马歇尔符号的经典尼尔状态。我们的结果表明，以结构为条件的虚时间传播给出了紧凑且可解释的回流波函数。
-**讨论重点：** 我们引入了传播器回流，其中平均场状态在虚时间内传播，交互作用被评估配置的哈特里场所取代。对于 $U/t=8$ 和空穴掺杂 $1/8$ 的哈伯德模型，现场 Hartree 场已经给出了比贾斯特罗回流状态更低的能量，并且学习的局部场在已发布的最低变分能量的 $0.4$ 到 $0.9\%$ 范围内。 结合关键词看，阅读时应重点关注Hubbard 模型相关的有效模型参数、电子关联强度、相图边界以及可与实验对照的谱学或输运信号。
-
-### 10. Cavity-mediated nonlocality collapses Dirac cones without symmetry breaking
-
-- Source: arXiv
-- Date: 2026-12-07T13:01:25Z
-- Venue: cond-mat.mes-hall, quant-ph
-- Authors: Jie-Cheng Feng, Ceren B. Dağ, Vasil Rokaj, Hang Liu, Dante M. Kennes, Angel Rubio
-- Link: https://arxiv.org/abs/2612.11005v1
-- Score: 14.0
-- Match: 摘要匹配 quantum many-body; 最近 3 天发布
-
-**中文摘要：** 光子可以介导原子、分子和固态平台之间的相互作用，为控制量子多体系统提供了通用途径。在腔体内，光子场通常近似为均匀的，产生无限范围的相互作用。然而，我们在这里表明，有限的相互作用范围可以是一个独立的控制参数，即使在固定的光-物质耦合强度下，它也可以定性地改变材料特性。 在耦合到线性偏振腔的石墨烯中，非局域相互作用驱动狄拉克锥体的塌缩，将周围的低能态转移到有限能量，同时保留对称性保护的交叉。对于足够长程的相互作用，这会导致准能隙，耗尽零测量节点附近的态密度，并产生光学吸收阈值。在现实的空腔中，塌陷的动量程度取决于空腔和样本大小。 总之，这些发现强调了空间非定域性在理解光与物质相互作用及其对材料特性的影响方面的重要性。
-**讨论重点：** 对于足够长程的相互作用，这会导致准能隙，耗尽零测量节点附近的态密度，并产生光学吸收阈值。在腔体内，光子场通常近似为均匀的，产生无限范围的相互作用。 结合关键词看，阅读时应重点关注量子多体相关的样品制备、实验表征条件、关键观测信号，以及这些信号如何支撑物理机制解释。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注交变磁性相关的交变磁性的对称性来源、动量空间自旋劈裂，以及这些特征如何影响输运、光学或磁动力学响应。
