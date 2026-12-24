@@ -1,13 +1,13 @@
 # Latest papers for 程旭丽
 
-Updated: 2026-12-23T04:35:24.215712+00:00
+Updated: 2026-12-24T04:41:28.069494+00:00
 Window: last 14 days
 
 ## Notes
 
-- arXiv query failed for 机器学习分子动力学模拟与热力学性质: The read operation timed out
+- arXiv query failed for 机器学习分子动力学模拟与热力学性质: HTTP Error 429: Too Many Requests
 - 机器学习分子动力学模拟与热力学性质 kept previous papers because the current query returned 0 results.
-- arXiv query failed for 凝聚态物理强关联体系和多铁性质: The read operation timed out
+- arXiv query failed for 凝聚态物理强关联体系和多铁性质: HTTP Error 429: Unknown Error
 - 凝聚态物理强关联体系和多铁性质 kept previous papers because the current query returned 0 results.
 
 ## 机器学习分子动力学模拟与热力学性质
@@ -22,8 +22,8 @@ Window: last 14 days
 - Score: 14.0
 - Match: 标题匹配 machine learning interatomic potential; 近两周发布
 
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 本文介绍了FACTO-ACKS2，这是一个基于电荷密度的框架，将局部等变FACTO模型与我们提出的核心-价原子凝聚Kohn-Sham DFT二阶近似（ACKS2）非局部自洽静电模块相结合。该框架针对涂抹的倒空间电荷密度以及总能量和原子力进行端到端训练，无需使用由分区导出的原子电荷标签。 QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 总体而言，通过集成倒空间电荷密度、能量和力监督，FACTO-ACKS2 能够对复杂的电化学界面进行具有预测性的、从头算准确的模拟，同时保持显式的电子保真度。
-**讨论重点：** 在此，我们介绍FACTO-ACKS2，这是一个基于电荷密度的框架，它将局部等变FACTO模型与我们提出的核心价原子凝聚Kohn-Sham DFT二阶近似（ACKS2）非局部自洽静电模块相结合。 电化学反应涉及电荷转移、界面极化和可变离子电荷态，因此需要明确的长程静电相互作用公式，而现有的静电MLIP要么依赖于任意的部分电荷划分，要么依赖于没有自洽电荷平衡的潜在电荷。 结合关键词看，阅读时应重点关注机器学习原子间势相关的第一性原理设置、对称性分析、能带或响应函数计算，以及这些量与可观测物性的对应关系。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注机器学习原子间势相关的第一性原理设置、对称性分析、能带或响应函数计算，以及这些量与可观测物性的对应关系。
 
 ### 2. Machine-Learning Interatomic Potentials for Heavy-Element Adsorption: Hg on Graphene as a First Step Toward Superheavy Elements
 
@@ -35,8 +35,8 @@ Window: last 14 days
 - Score: 13.0
 - Match: 摘要匹配 DeepMD; 摘要匹配 DeePMD-kit; 近两周发布
 
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 因此，对于弱结合的重元素吸附质，参考数据中脱附坐标的覆盖范围比模型选择更重要。公开可用的工作流程为开发针对SHE的MLIP提供了经过验证的起点。
-**讨论重点：** 作为第一步，我们使用石墨烯上的单个Hg吸附原子作为测试系统，从头开始构建并验证了针对Hg（鎶的较轻的第12族同系物）的MLIP工作流程。因此，对于弱结合的重元素吸附物，参考数据中脱附坐标的覆盖范围比模型选择更为重要。 结合关键词看，阅读时应重点关注DeepMD、DeePMD-kit相关的第一性原理设置、对称性分析、能带或响应函数计算，以及这些量与可观测物性的对应关系。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注DeepMD、DeePMD-kit相关的第一性原理设置、对称性分析、能带或响应函数计算，以及这些量与可观测物性的对应关系。
 
 ### 3. CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis
 
@@ -61,8 +61,8 @@ Window: last 14 days
 - Score: 11.0
 - Match: 摘要匹配 MACE potential; 标题匹配 MACE interatomic potential; 近两周发布
 
-**中文摘要：** 机器学习的原子间势能可以在超出标准方法的长度和时间尺度上接近密度泛函理论的精度。有了合适的训练数据，它们可以描述从溶剂化蛋白质到界面以及晶体或无序固体的各种系统。然而，即使使用经过训练的势函数，在每一步评估力所需要的时间和内存也会限制模拟的范围。 本文介绍了TurboMACE，这是一种用于训练MACE势的推理引擎，能够在单个GPU上快速模拟包含数百万个原子的系统，大大拓展了规模的边界。该引擎预先计算与距离相关的相互作用，为角度相互作用生成特定于模型的代码，并在连续的原子组之间重复使用内存。批处理和分块处理也能在ASE和i-PI工作流程中更好地利用GPU，从而实现大规模核量子模拟。 QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 与此同时，更快的力学计算使研究人员能够在相同的计算预算内，在更长的物理时间内跟踪原子的运动。
-**讨论重点：** 本文介绍了TurboMACE，这是一种用于训练MACE势的推理引擎，可在单个GPU上快速模拟包含数百万个原子的系统，大大拓宽了规模的边界。机器学习的原子间势能可以在超出标准方法的长度和时间尺度上接近密度泛函理论的精度。 结合关键词看，阅读时应重点关注MACE 势函数、MACE interatomic potential相关的第一性原理设置、对称性分析、能带或响应函数计算，以及这些量与可观测物性的对应关系。
+**中文摘要：** 自动翻译暂不可用，以下为原文摘要：Machine-learned interatomic potentials can approach the accuracy of density functional theory at length and time scales beyond standard methods. With suitable training data, they can describe systems ranging from solvated proteins to interfaces and crystalline or disordered solids. However, even with a trained potential, the time and memory needed to evaluate forces at every step limit how far a simulation can reach. Here, we present TurboMACE, an inference engine for trained MACE potentials that allows rapid simulation of systems containing millions of atoms on a single GPU, vastly pushing the boundary of scale. The engine precomputes distance-dependent interactions, generates model-specific code for angular interactions, and reuses memory across successive groups of atoms. Batching and tiling also make better use of the GPU in ASE and i-PI workflows, enabling nuclear quantum simulations at scale. In a 32-bead water simulation, native bead batching delivered 14.5x the throughput of the fastest i-PI setup tested. For a SrTiO3 test system, on one A100 80 GB card and 65.89 GB of pinned host memory, TurboMACE completed three consecutive energy, force, and stress evaluations for 25.74 million atoms, 2.9 times as many atoms as tiled Symmetrix-XL handled under the same criterion. In contrast, mace-torch accelerated with cuEquivariance only reached 61,000 atoms. By using compute resources more efficiently, TurboMACE brings much larger systems within reach. At the same time, faster force calculations let researchers follow atomic motion over longer physical times within the same computing budget.
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注MACE 势函数、MACE interatomic potential相关的第一性原理设置、对称性分析、能带或响应函数计算，以及这些量与可观测物性的对应关系。
 
 ### 5. Revisiting delta-learning for reliable adaptation of universal interatomic potentials
 
