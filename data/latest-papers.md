@@ -1,57 +1,94 @@
 # Latest papers for 程旭丽
 
-Updated: 2026-12-24T04:41:28.069494+00:00
+Updated: 2026-12-25T04:22:31.284511+00:00
 Window: last 14 days
 
 ## Notes
 
-- arXiv query failed for 机器学习分子动力学模拟与热力学性质: HTTP Error 429: Too Many Requests
-- 机器学习分子动力学模拟与热力学性质 kept previous papers because the current query returned 0 results.
-- arXiv query failed for 凝聚态物理强关联体系和多铁性质: HTTP Error 429: Unknown Error
+- arXiv query failed for 凝聚态物理强关联体系和多铁性质: HTTP Error 429: Too Many Requests
 - 凝聚态物理强关联体系和多铁性质 kept previous papers because the current query returned 0 results.
 
 ## 机器学习分子动力学模拟与热力学性质
 
-### 1. FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces
+### 1. Phase Diagram Construction Using Universal Machine Learning Interatomic Potentials
 
 - Source: arXiv
-- Date: 2026-12-15T06:20:56Z
+- Date: 2026-12-23T00:26:57Z
 - Venue: cond-mat.mtrl-sci
-- Authors: Taiping Hu, Runze Liu, Li Fu, Chang Han, Siyuan Liu, Tianze Zheng
-- Link: https://arxiv.org/abs/2612.23832v1
-- Score: 14.0
-- Match: 标题匹配 machine learning interatomic potential; 近两周发布
+- Authors: Kareem Abdelmaqsoud, Karim Gadelrab
+- Link: https://arxiv.org/abs/2612.38088v1
+- Score: 16.0
+- Match: 标题匹配 machine learning interatomic potential; 最近 3 天发布
 
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
-**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注机器学习原子间势相关的第一性原理设置、对称性分析、能带或响应函数计算，以及这些量与可观测物性的对应关系。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
+**讨论重点：** 因此，相图提供了一个严苛的、与工程相关的热力学基准，该基准对于uMLIP的开发很有用。将训练泛函切换为r$^{2}$SCAN，可显著降低Ge和Si的误差，并使二元共晶温度接近实验值，部分原因是误差相互抵消。 结合关键词看，阅读时应重点关注机器学习原子间势相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
 
-### 2. Machine-Learning Interatomic Potentials for Heavy-Element Adsorption: Hg on Graphene as a First Step Toward Superheavy Elements
+### 2. Quantum-Aware Fifth-Generation High-Dimensional Neural Network Potentials
 
 - Source: arXiv
-- Date: 2026-12-15T11:12:07Z
+- Date: 2026-12-21T11:24:21Z
+- Venue: physics.chem-ph, cond-mat.mtrl-sci, physics.comp-ph
+- Authors: Alexander L. M. Knoll, Maite Böhm, Jörg Behler
+- Link: https://arxiv.org/abs/2612.34559v1
+- Score: 15.0
+- Match: 标题匹配 neural network potential; 最近 3 天发布
+
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
+**讨论重点：** 该方法以模块化Python库的形式实现，便于与多种类型的MLP相结合，其性能通过一系列具有挑战性的基准系统进行了说明。为了实现这一目标，它们需要捕捉系统的基本物理原理。 结合关键词看，阅读时应重点关注神经网络势相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
+
+### 3. Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers
+
+- Source: arXiv
+- Date: 2026-12-23T19:00:02Z
 - Venue: cond-mat.mtrl-sci
-- Authors: Shiladitya Karmakar, Miroslav Iliaš, Dipayan Sen
-- Link: https://arxiv.org/abs/2612.24245v1
+- Authors: Hanchen Deng, Wanxing Lin
+- Link: https://arxiv.org/abs/2612.39795v1
 - Score: 13.0
-- Match: 摘要匹配 DeepMD; 摘要匹配 DeePMD-kit; 近两周发布
+- Match: 摘要匹配 machine learning molecular dynamics; 最近 3 天发布
 
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
-**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注DeepMD、DeePMD-kit相关的第一性原理设置、对称性分析、能带或响应函数计算，以及这些量与可观测物性的对应关系。
+**中文摘要：** 二维IV-V族化合物引起了人们的极大兴趣，因为它们的电子性质对成分和原子堆积都非常敏感。在 Janus 碳-p 族元素化合物中，每个 C-C 键的两端都面向不同的 p 族元素。本文中，我们使用第一性原理计算来比较十种 Janus 碳族元素-p 族元素化合物及其 Si、Ge、Sn 和 Pb 类似物的两种堆叠方式。我们还通过机器学习分子动力学（MLMD）研究了C$_2$NP和Pb$_2$SbBi。 在$Γ$处的C$_2$NP的最高光学模式中，两个碳原子朝相反方向运动，且朝向P的碳原子的振动权重是朝向N的碳原子的两倍多。在下一个较低的模式中，原子同相运动，且面向氮的碳占主导地位。谐振模式分离从$α$中的19.348 meV增加到$β$中的25.223 meV。自洽声子计算预测，$β$-C$_2$NP中高阶模式在0至1000 K范围内软化0.813 meV。 QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
+**讨论重点：** 我们还通过机器学习分子动力学（MLMD）研究了C$_2$NP和Pb$_2$SbBi。在Janus碳磷化物中，每个C-C键的两端面向不同的磷元素。 结合关键词看，阅读时应重点关注机器学习分子动力学相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
 
-### 3. CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis
+### 4. Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration
 
 - Source: arXiv
-- Date: 2026-12-14T03:10:36Z
-- Venue: physics.comp-ph, cond-mat.mtrl-sci, physics.chem-ph
-- Authors: Taishiro Wakamiya, Atsushi Ishikawa
-- Link: https://arxiv.org/abs/2612.21401v1
+- Date: 2026-12-18T10:07:06Z
+- Venue: physics.chem-ph, cond-mat.mtrl-sci
+- Authors: Linus C. Erhard, Johannes Schörghuber, Liangzhao Huang, Yury Lysogorskiy, Aleix Comas-Vives, Ralf Drautz
+- Link: https://arxiv.org/abs/2612.30432v1
 - Score: 12.0
 - Match: 标题匹配 machine learning interatomic potential; 近两周发布
 
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
-**讨论重点：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 结合关键词看，阅读时应重点关注机器学习原子间势相关的模拟体系、时间尺度、温度条件、动力学稳定性，以及有限温度性质对势函数质量的敏感性。
+**中文摘要：** 自动翻译暂不可用，以下为原文摘要：Simulating electrified systems on the required length and time scales to match experimental observations is a central challenge in atomistic modeling. Machine learning potentials are in principle able to reach these time scales; however, they typically fail to include the required physics in the form of charge transfer, long-range interactions, and different electrochemical potentials. In this work, we connect the graph atomic cluster expansion (GRACE) machine learning interatomic potential scheme with atom-condensed Kohn--Sham density functional theory approximated to second order (ACKS2), an advanced charge equilibration scheme. We train the model on density functional theory (DFT) calculations with fixed atom-centered external potentials, which can probe the electronic response of both metals and insulators. We show that the model is able to appropriately differentiate between metallic and dielectric response. Finally, we apply this model to two systems, electrified copper--water interfaces and solvated iron ions in water. In molecular dynamics simulations of a water film between two copper electrodes held at a fixed voltage, the model reproduces the characteristic response of the water in contact with the electrodes, which turns its hydrogen atoms toward the negative electrode and chemisorbs on the positive one. Moreover, since the model takes oxidation states as input, it provides separate diabatic potential energy surfaces for $\mathrm{Fe}^{2+}$ and $\mathrm{Fe}^{3+}$, which allows us to calculate the reorganization energy of the $\mathrm{Fe}^{2+}$/$\mathrm{Fe}^{3+}$ self-exchange reaction.
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注机器学习原子间势相关的模拟体系、时间尺度、温度条件、动力学稳定性，以及有限温度性质对势函数质量的敏感性。
 
-### 4. TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials
+### 5. Efficient learning for accurate modeling large pore zeolites and the response to temperature and pressure
+
+- Source: arXiv
+- Date: 2026-12-21T17:11:22Z
+- Venue: cond-mat.mtrl-sci, physics.chem-ph, physics.comp-ph
+- Authors: Antonio Rivas-Blanco, Fátima Ruíz-Ceballos, A. Rabdel Ruíz-Salvador, Said Hamad, Salvador R. G. Balestra
+- Link: https://arxiv.org/abs/2612.35239v1
+- Score: 11.0
+- Match: 摘要匹配 DeepMD; 最近 3 天发布
+
+**中文摘要：** 沸石的机器学习势通常通过枚举近常压下的许多骨架来训练，因此必须从骨架之间的差异推断每个骨架的压缩性。 QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
+**讨论重点：** 在五种压力下对199种骨架的941种弛豫态进行的DFT基准测试中，MACE-SiO$_2$重现了相对于$α$-石英的过量能量，平均绝对误差为1.0 meV/原子，晶胞体积误差在1.6%以内；而DeePMD的相应误差为9.2 meV/原子和2.8%，通用PBE势MACE-MP-0的相应误差为45.8 meV/原子和6.3%。这使得一半的沸石位于石英之下。 沸石的机器学习势通常通过枚举近常压下的许多骨架来训练，因此必须从骨架之间的差异推断每个骨架的压缩性。 结合关键词看，阅读时应重点关注DeepMD相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
+
+### 6. Deep machine learning interatomic potential for vanadium oxide
+
+- Source: arXiv
+- Date: 2026-12-17T07:43:13Z
+- Venue: cond-mat.mtrl-sci
+- Authors: Jemal Yimer Damte, Hassan Ataalite, Jiri Houska
+- Link: https://arxiv.org/abs/2612.29459v1
+- Score: 11.0
+- Match: 标题匹配 machine learning interatomic potential; 近两周发布
+
+**中文摘要：** 自动翻译暂不可用，以下为原文摘要：Vanadium dioxide is a technologically important thermochromic material with many applications. A deep machine learning interatomic potential was developed for VO2 using density functional theory reference data spanning its thermochromic polymorphs VO2 (R) and VO2 (M1), non-thermochromic polymorphs VO2 (A) and VO2 (B), other stoichiometries including V2O3, V3O5, V3O7 and V2O5, scaled bulk cells, vacancy-containing configurations, low-index surfaces, and finite-temperature environments. The reference calculations employed DFT+U with the effective Hubbard U parameter applied to V 3d states, while the configurational space was progressively expanded through concurrent learning over 300-1200 K. For example, independent phase- and temperature-resolved tests yielded energy RMSE values of 2.70-4.93 meV/atom and force RMSE values of 0.144-0.233 eV/Angstrom for VO2 (R) and (M1), as well as reasonably reproduced lattice parameters, linear thermal expansion coefficients and partial radial distribution functions. Stress-strain simulations performed along all three Cartesian directions yielded Young's moduli of approximately 141 GPa for VO2 (R) and 130 GPa for VO2 (M1). Overall, the developed potential provides an accurate and computationally efficient description of the energetic, structural, thermal, and mechanical behavior of the principal VO2 phases, while calculations for additional VO2 polymorphs and VOx stoichiometries provide broader structural assessments beyond the primary R/M1 validation set.
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注机器学习原子间势相关的有效模型参数、电子关联强度、相图边界以及可与实验对照的谱学或输运信号。
+
+### 7. TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials
 
 - Source: arXiv
 - Date: 2026-12-10T00:30:28Z
@@ -59,88 +96,49 @@ Window: last 14 days
 - Authors: Oskar G. Soulas, Louie Slocombe, George E. H. Smith, David O. Scanlon
 - Link: https://arxiv.org/abs/2612.15932v1
 - Score: 11.0
-- Match: 摘要匹配 MACE potential; 标题匹配 MACE interatomic potential; 近两周发布
+- Match: 摘要匹配 MACE potential; 标题匹配 MACE interatomic potential
 
 **中文摘要：** 自动翻译暂不可用，以下为原文摘要：Machine-learned interatomic potentials can approach the accuracy of density functional theory at length and time scales beyond standard methods. With suitable training data, they can describe systems ranging from solvated proteins to interfaces and crystalline or disordered solids. However, even with a trained potential, the time and memory needed to evaluate forces at every step limit how far a simulation can reach. Here, we present TurboMACE, an inference engine for trained MACE potentials that allows rapid simulation of systems containing millions of atoms on a single GPU, vastly pushing the boundary of scale. The engine precomputes distance-dependent interactions, generates model-specific code for angular interactions, and reuses memory across successive groups of atoms. Batching and tiling also make better use of the GPU in ASE and i-PI workflows, enabling nuclear quantum simulations at scale. In a 32-bead water simulation, native bead batching delivered 14.5x the throughput of the fastest i-PI setup tested. For a SrTiO3 test system, on one A100 80 GB card and 65.89 GB of pinned host memory, TurboMACE completed three consecutive energy, force, and stress evaluations for 25.74 million atoms, 2.9 times as many atoms as tiled Symmetrix-XL handled under the same criterion. In contrast, mace-torch accelerated with cuEquivariance only reached 61,000 atoms. By using compute resources more efficiently, TurboMACE brings much larger systems within reach. At the same time, faster force calculations let researchers follow atomic motion over longer physical times within the same computing budget.
 **讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注MACE 势函数、MACE interatomic potential相关的第一性原理设置、对称性分析、能带或响应函数计算，以及这些量与可观测物性的对应关系。
 
-### 5. Revisiting delta-learning for reliable adaptation of universal interatomic potentials
+### 8. FACTO-ACKS2: A charge-density-informed machine learning interatomic potential for reactive electrode-electrolyte interfaces
 
 - Source: arXiv
-- Date: 2026-12-15T05:42:01Z
-- Venue: cond-mat.mtrl-sci, physics.chem-ph
-- Authors: Wenwen Li, Nontawat Charoenphakdee, Yuta Tsuboi, So Takamoto
-- Link: https://arxiv.org/abs/2612.23782v1
-- Score: 10.0
-- Match: 摘要匹配 MACE potential; 近两周发布
-
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
-**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注MACE 势函数相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
-
-### 6. High-Dimensional Neural Network Potentials for Silicon/Graphene Interfaces, Graphene, and Bulk Silicon
-
-- Source: arXiv
-- Date: 2026-12-11T05:07:16Z
-- Venue: cond-mat.mtrl-sci, physics.comp-ph
-- Authors: Rumana Hasan, Dibakar Datta
-- Link: https://arxiv.org/abs/2612.19205v1
-- Score: 10.0
-- Match: 标题匹配 neural network potential; 近两周发布
-
-**中文摘要：** 自动翻译暂不可用，以下为原文摘要：Interfaces between dissimilar materials govern the structural, mechanical, and transport properties of many functional devices. Silicon/graphene heterostructures are promising for energy storage, as graphene can provide mechanical confinement and conductive pathways while accommodating structural changes in Si. Their atomistic description is nevertheless challenging: the interfacial region combines disordered Si, graphitic carbon, lattice defects, and heterogeneous Si--C and van der Waals interactions, while density functional theory (DFT), although accurate, is restricted to small systems and short timescales. To address this, we develop three high-dimensional neural network potentials (HDNNPs) based on atom-centered symmetry functions for amorphous Si/graphene interfaces, graphene, and bulk Si, trained on DFT and ab initio molecular dynamics reference data. The datasets comprise 4811, 5346, and 4200 configurations, respectively, sampled between 300 and 1600 K. Sequential five-stage hyperparameter screening reveals system-dependent optimal angular exponents, symmetry-function scaling, cutoff functions and radii, and Kalman-filter parameters. The potentials achieve respective test root-mean-square errors of 0.989, 0.724, and 4.268 meV/atom for energies and 155.0, 66.2, and 128.2 meV $Å^{-1}$ for forces, with small generalization gaps. Validation on independent structures shows that test-level accuracy is retained for configurations whose local environments are represented in the reference data, whereas larger deviations arise for multilayer graphene, double interfaces, and new defect combinations that are absent from the training data. These results provide a foundation for large-scale atomistic simulations at near-DFT accuracy within the reference dom...
-**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注神经网络势相关的模拟体系、时间尺度、温度条件、动力学稳定性，以及有限温度性质对势函数质量的敏感性。
-
-### 7. Using machine learning to determine the effect of long-range electrostatics on the ferroelectric transition in BaTiO$_3$
-
-- Source: arXiv
-- Date: 2026-12-14T08:51:39Z
+- Date: 2026-12-15T06:20:56Z
 - Venue: cond-mat.mtrl-sci
-- Authors: Mohamed Abdelilah Fadla, Miryam Arredondo, David M. Wilkins, Gareth A. Tribello
-- Link: https://arxiv.org/abs/2612.21778v1
-- Score: 9.0
-- Match: 摘要匹配 machine learning interatomic potential; 近两周发布
-
-**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
-**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注机器学习原子间势相关的极化翻转、磁电耦合、自旋-晶格耦合以及多铁序参量之间的相互制约。
-
-### 8. Evaluating foundational machine learning interatomic potentials on solid-state surface thermodynamics
-
-- Source: arXiv
-- Date: 2026-12-10T22:58:00Z
-- Venue: cond-mat.mtrl-sci
-- Authors: Kyle Noordhoek, Christopher Akiki, Armand J. Lannerd, Christopher J. Bartel
-- Link: https://arxiv.org/abs/2612.17754v1
+- Authors: Taiping Hu, Runze Liu, Li Fu, Chang Han, Siyuan Liu, Tianze Zheng
+- Link: https://arxiv.org/abs/2612.23832v1
 - Score: 9.0
 - Match: 标题匹配 machine learning interatomic potential; 近两周发布
 
 **中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
-**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注机器学习原子间势相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注机器学习原子间势相关的第一性原理设置、对称性分析、能带或响应函数计算，以及这些量与可观测物性的对应关系。
 
-### 9. Finite-Temperature Potential Energy Surfaces for Universal Machine Learning Interatomic Potentials
-
-- Source: arXiv
-- Date: 2026-12-09T08:48:29Z
-- Venue: cond-mat.mtrl-sci, physics.comp-ph
-- Authors: Abhishek Ojha, Hafijullah Rajaullah Khan, Shubham Sharma, Michael Wolloch, Ferenc Karsai, Martijn Marsman
-- Link: https://arxiv.org/abs/2612.14588v1
-- Score: 8.0
-- Match: 标题匹配 machine learning interatomic potential; 近两周发布
-
-**中文摘要：** 自动翻译暂不可用，以下为原文摘要：Universal machine learning interatomic potentials (uMLIPs) are trained on large databases of density functional theory (DFT) calculations, which are dominated by relaxed structures. uMLIPs trained on such data underestimate the forces on atoms away from equilibrium, an effect known as potential softening. Finite-temperature configurations reduce this softening and are obtained either by rattling the atoms at random or by selecting snapshots from millions of molecular dynamics (MD) steps. In this work, we show that MD sampling can be replaced by a single configuration per material, which we generate with the one-shot frozen-phonon method. The atoms of each material are displaced along all phonon modes at once, at a temperature set from its own phonon spectrum. Using this method, we construct the FiTPES dataset and train a MACE model on it from scratch. To illustrate its use in materials discovery, we test the model on unrelaxed structures from the generative model MatterGen and compare it with the MatPES model, a model fine-tuned on MD-sampled configurations. We find that both models are of comparable accuracy for energies, forces and stresses, relax most structures to the DFT minimum and reproduce DFT vibrational frequencies. The FiTPES model reaches this accuracy after training from scratch on a single configuration per material, which enables the fast generation of training data for uMLIPs.
-**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注机器学习原子间势相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
-
-### 10. GPTFF-metal: A machine learning interatomic potential for metals and alloys validated across multiple properties
+### 9. Machine-Learning Interatomic Potentials for Heavy-Element Adsorption: Hg on Graphene as a First Step Toward Superheavy Elements
 
 - Source: arXiv
-- Date: 2026-12-08T09:46:58Z
+- Date: 2026-12-15T11:12:07Z
 - Venue: cond-mat.mtrl-sci
-- Authors: Jiangnan Zheng, Tenglong Lu, Fankai Xie, Qingchen Li, Yifan Huang, Hanwen Kang
-- Link: https://arxiv.org/abs/2612.12825v1
+- Authors: Shiladitya Karmakar, Miroslav Iliaš, Dipayan Sen
+- Link: https://arxiv.org/abs/2612.24245v1
+- Score: 8.0
+- Match: 摘要匹配 DeepMD; 摘要匹配 DeePMD-kit; 近两周发布
+
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
+**讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注DeepMD、DeePMD-kit相关的第一性原理设置、对称性分析、能带或响应函数计算，以及这些量与可观测物性的对应关系。
+
+### 10. CatHamIP: A Unified Machine Learning Interatomic Potential and Electronic Hamiltonian Model for Heterogeneous Catalysis
+
+- Source: arXiv
+- Date: 2026-12-14T03:10:36Z
+- Venue: physics.comp-ph, cond-mat.mtrl-sci, physics.chem-ph
+- Authors: Taishiro Wakamiya, Atsushi Ishikawa
+- Link: https://arxiv.org/abs/2612.21401v1
 - Score: 8.0
 - Match: 标题匹配 machine learning interatomic potential; 近两周发布
 
-**中文摘要：** 自动翻译暂不可用，以下为原文摘要：Building on the original GPTFF, we updated its architecture to develop GPTFF-metal, a metal-specific machine learning interatomic potential trained on over 24 million metal and alloy structures from Open Materials 2024 (OMat24). With approximately 1.22 million trainable parameters, it jointly predicts energies, atomic forces, and stresses. On an official OMat24 validation subset comprising 397,129 configurations spanning 56 metallic elements, the force-prioritized model achieves a force mean absolute error (MAE) of 78.9 meV Å^-1, while the model trained with equal energy and force weights achieves an energy MAE of 19.0 meV atom^-1. Predictions for selected systems generally agree with DFT or experimental references for elastic constants, phonon dispersions, lattice thermal conductivities, melting temperatures, and vacancy migration barriers. Trained on a large-scale dataset of metallic configurations, GPTFF-metal provides a domain-specific potential with accurate atomic-force predictions and high computational efficiency for simulating mechanical, thermal, and defect processes in metals and alloys.
-**讨论重点：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 结合关键词看，阅读时应重点关注机器学习原子间势相关的第一性原理设置、对称性分析、能带或响应函数计算，以及这些量与可观测物性的对应关系。
+**中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
+**讨论重点：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 结合关键词看，阅读时应重点关注机器学习原子间势相关的模拟体系、时间尺度、温度条件、动力学稳定性，以及有限温度性质对势函数质量的敏感性。
 
 ## 凝聚态物理强关联体系和多铁性质
 
