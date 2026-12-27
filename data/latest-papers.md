@@ -1,11 +1,11 @@
 # Latest papers for 程旭丽
 
-Updated: 2026-12-26T04:20:22.959719+00:00
+Updated: 2026-12-27T04:00:13.445239+00:00
 Window: last 14 days
 
 ## Notes
 
-- arXiv query failed for 机器学习分子动力学模拟与热力学性质: The read operation timed out
+- arXiv query failed for 机器学习分子动力学模拟与热力学性质: HTTP Error 429: Unknown Error
 - 机器学习分子动力学模拟与热力学性质 kept previous papers because the current query returned 0 results.
 - arXiv query failed for 凝聚态物理强关联体系和多铁性质: The read operation timed out
 - 凝聚态物理强关联体系和多铁性质 kept previous papers because the current query returned 0 results.
@@ -23,7 +23,7 @@ Window: last 14 days
 - Match: 标题匹配 machine learning interatomic potential; 最近 3 天发布
 
 **中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
-**讨论重点：** 因此，相图提供了一个具有挑战性、与工程相关的热力学基准，该基准对于uMLIP的开发很有用。将训练泛函切换到r$^{2}$SCAN，可显著降低Ge和Si的误差，并使二元共晶温度接近实验值，部分原因是误差相互抵消。 结合关键词看，阅读时应重点关注机器学习原子间势相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
+**讨论重点：** 因此，相图提供了一个严格的、与工程相关的热力学基准，这对于uMLIP的开发非常有用。将训练泛函切换为r$^{2}$SCAN可显著降低Ge和Si的误差，并使二元共晶温度接近实验值，部分原因是消除了误差。 结合关键词看，阅读时应重点关注机器学习原子间势相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
 
 ### 2. Quantum-Aware Fifth-Generation High-Dimensional Neural Network Potentials
 
@@ -36,7 +36,7 @@ Window: last 14 days
 - Match: 标题匹配 neural network potential; 最近 3 天发布
 
 **中文摘要：** QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
-**讨论重点：** 该方法以模块化Python库的形式实现，便于与多种类型的MLP相结合，其性能通过一系列具有挑战性的基准系统进行了说明。为了实现这一目标，它们需要捕捉系统的底层物理学。 结合关键词看，阅读时应重点关注神经网络势相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
+**讨论重点：** 该方法以模块化Python库的形式实现，便于与多种类型的MLP相结合，其性能通过一系列具有挑战性的基准系统进行了说明。为了实现这一目标，它们需要捕捉系统的基本物理原理。 结合关键词看，阅读时应重点关注神经网络势相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
 
 ### 3. Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers
 
@@ -48,8 +48,8 @@ Window: last 14 days
 - Score: 13.0
 - Match: 摘要匹配 machine learning molecular dynamics; 最近 3 天发布
 
-**中文摘要：** 二维IV-V族化合物引起了人们的极大兴趣，因为它们的电子性质对成分和原子堆积都非常敏感。在Janus碳-p族元素化合物中，每个C-C键的两端面向不同的p族元素。本文中，我们使用第一性原理计算来比较十种Janus碳-p族元素化合物及其Si、Ge、Sn和Pb类似物的两种堆叠方式。我们还通过机器学习分子动力学（MLMD）研究了C$_2$NP和Pb$_2$SbBi。 在$Γ$处C$_2$NP的最高光学模式中，两个碳原子朝相反方向运动，且朝向P的碳原子的振动权重是朝向N的碳原子的两倍多。在下一个较低的模式中，原子同相运动，且面向氮的碳占主导地位。谐振模间距从$α$中的19.348 meV增加到$β$中的25.223 meV。自洽声子计算预测，$β$-C$_2$NP中较高模式在0至1000 K范围内软化0.813 meV。 QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
-**讨论重点：** 我们还通过机器学习分子动力学（MLMD）研究了C$_2$NP和Pb$_2$SbBi。在Janus碳-p族元素化合物中，每个C-C键的两端面朝不同的p族元素。 结合关键词看，阅读时应重点关注机器学习分子动力学相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
+**中文摘要：** 二维IV-V族化合物引起了人们的极大兴趣，因为它们的电子性质对成分和原子堆积都非常敏感。在Janus碳-含氮元素化合物中，每个C-C键的两端面向不同的含氮元素。本文中，我们使用第一性原理计算来比较十种 Janus 碳-p 族元素化合物及其 Si、Ge、Sn 和 Pb 类似物的两种堆积方式。我们还通过机器学习分子动力学（MLMD）研究了C$_2$NP和Pb$_2$SbBi。 在$Γ$处的C$_2$NP的最高光学模式中，两个碳原子朝相反方向运动，且朝向P的碳的振动权重是朝向N的碳的振动权重的两倍多。在下一个较低的模式中，原子同相运动，且面向氮的碳占主导地位。谐波模式分离从$α$中的19.348 meV增加到$β$中的25.223 meV。自洽声子计算预测，$β$-C$_2$NP中高阶模式在0至1000 K范围内软化0.813 meV。 QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS
+**讨论重点：** 我们还通过机器学习分子动力学（MLMD）研究了C$_2$NP和Pb$_2$SbBi。在Janus碳磷化物中，每个C-C键的两端面向不同的磷元素。 结合关键词看，阅读时应重点关注机器学习分子动力学相关的基准数据集、评价指标、误差来源，以及不同模型在精度、效率和可迁移性之间的取舍。
 
 ### 4. Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration
 
@@ -61,7 +61,7 @@ Window: last 14 days
 - Score: 12.0
 - Match: 标题匹配 machine learning interatomic potential; 近两周发布
 
-**中文摘要：** 在所需的长度和时间尺度上模拟带电系统以匹配实验观测结果，是原子建模中的一个核心挑战。机器学习势能原则上能够达到这些时间尺度；然而，它们通常无法以电荷转移、长程相互作用和不同电化学势的形式包含所需的物理学。 QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 最后，我们将该模型应用于两个系统：带电的铜-水界面和水中的溶剂化铁离子。在两个铜电极之间保持固定电压的水膜的分子动力学模拟中，该模型再现了水与电极接触时的特征响应，即水的氢原子转向负极并在正极上发生化学吸附。（部分摘要片段自动翻译失败，建议打开原文核对完整摘要。）
+**中文摘要：** 在所需的长度和时间尺度上模拟带电系统以匹配实验观测结果，是原子建模中的一个核心挑战。机器学习势能原则上能够达到这些时间尺度；然而，它们通常无法以电荷转移、长程相互作用和不同电化学势的形式包含所需的物理学。 QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS 最后，我们将该模型应用于两个系统：带电的铜-水界面和水中的溶剂化铁离子。在两个保持固定电压的铜电极之间水膜的分子动力学模拟中，该模型再现了水与电极接触时的特征响应，即水的氢原子转向负极并在正极上发生化学吸附。 此外，由于该模型将氧化态作为输入，因此它为$\mathrm{Fe}^{2+}$和$\mathrm{Fe}^{3+}$提供了独立的非绝热势能面，这使我们能够计算$\mathrm{Fe}^{2+}$/$\mathrm{Fe}^{3+}$自交换反应的重组能。
 **讨论重点：** 可重点阅读摘要中关于研究对象、方法设计和关键验证的描述。 结合关键词看，阅读时应重点关注机器学习原子间势相关的模拟体系、时间尺度、温度条件、动力学稳定性，以及有限温度性质对势函数质量的敏感性。
 
 ### 5. Efficient learning for accurate modeling large pore zeolites and the response to temperature and pressure
